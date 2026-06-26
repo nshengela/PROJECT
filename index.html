@@ -1,0 +1,2320 @@
+<!DOCTYPE html>
+
+<html lang="ka">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+   GWP - გადაწყვეტილების შესრულების შეფასება
+  </title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+   :root{--bg:#0f1623;--side:#151f31;--card:#1c2940;--line:rgba(255,255,255,.08);--text:#f7f9fc;--muted:#a6b5ca;--green:#52AB71;--blue:#3675AF}*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Noto Sans Georgian',sans-serif;background:linear-gradient(135deg,#0f1623,#121b2c);color:var(--text)}.header{width:100%;padding:20px 40px;border-bottom:1px solid var(--line);background:rgba(21,31,49,.95)}.header-inner{display:flex;align-items:center;gap:18px}.logo{height:80px;width:auto;object-fit:contain}.header h1{font-size:1.15rem;font-weight:400;letter-spacing:-0.02em;margin:0}.layout{display:grid;grid-template-columns:260px 1fr;min-height:calc(100vh - 100px)}.sidebar{background:var(--side);border-right:1px solid var(--line);padding:30px 20px}.menu{display:flex;flex-direction:column;gap:10px}.menu button{width:100%;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);color:var(--muted);text-align:left;cursor:pointer;font-family:inherit;transition:.2s}.menu button:hover{color:white;border-color:#3675AF}.menu button.active{color:white;border-color:#3675AF}.menu span{display:block;color:#3675AF;font-size:.75rem;font-weight:400;margin-bottom:4px}.content{padding:24px 32px}.section{display:none}.section.active{display:block}.content-card{background:var(--card);border:1px solid var(--line);border-radius:24px;min-height:700px;padding:35px;max-width:1080px}.content-card h2{margin-bottom:15px}.content-card p{color:var(--muted);line-height:1.7}.d43-page{max-width:1080px;width:100%;background:none;border:none;border-radius:0;min-height:auto;padding:0}.decision-intro{margin-bottom:23px;padding:15px 20px;border-radius:22px;border:1px solid rgba(255,255,255,0.24)}.decision-intro h2{font-size:1.1rem;margin:0 0 10px;color:#ffffff;font-weight:400}.decision-intro p{max-width:none;color:var(--muted);font-size:.95rem;line-height:1.4;margin:0}.topic-panel{width:100%;background:none;border:1px solid rgba(120,190,247,.24);border-radius:22px;overflow:hidden}.topic-header{display:flex;align-items:center;gap:15px;padding:20px 22px;border-bottom:1px solid rgba(255,255,255,.08)}.topic-number{width:35px;min-width:35px;height:35px;border-radius:14px;background:rgba(82,171,113,.16);border:1px solid rgba(82,171,113,.42);color:var(--green);display:flex;align-items:center;justify-content:center;font-weight:400;font-size:1.1rem}.topic-header span{display:block;margin-top:4px;color:var(--muted);font-weight:400;font-size:.9rem}.topic-body{padding:20px}.green-note{margin:0 0 20px;padding:15px 17px;border-radius:16px;border-left:4px solid var(--green);background:rgba(82,171,113,.09);color:#ffffff;line-height:1.65;font-size:.85rem}.small-text{color:var(--muted);font-size:.9rem;line-height:1.65;margin:0 0 18px;max-width:980px}.flow-stats{display:flex;align-items:center;gap:16px;margin:20px 0 26px;flex-wrap:wrap}.flow-item{text-align:center;min-width:135px}.flow-item strong{display:block;font-size:1.42rem;color:#78bef7;margin-bottom:6px;line-height:1.1}.flow-item span{display:block;color:var(--muted);font-size:.84rem;line-height:1.45}.flow-arrow{color:var(--green);font-size:1.7rem;font-weight:400;opacity:.95}.flow-item.final strong{color:var(--white)}.flow-stats.one-line{flex-wrap:nowrap;align-items:stretch;gap:10px}.flow-stats.one-line .flow-item{flex:1 1 0;min-width:0;min-height:190px;padding:10px 8px;display:flex;flex-direction:column;justify-content:center}.flow-stats.one-line .flow-item strong{font-size:1.42rem;line-height:1.1}.flow-stats.one-line .flow-item span{font-size:.84rem;line-height:1.45}.flow-stats.one-line .flow-arrow{flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:1.45rem}.node-diagram{position:relative;width:100%;max-width:700px;height:500px;margin:22px 0 6px}.node{position:absolute;width:215px;min-height:108px;padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,rgba(239,100,100,.12),rgba(54,117,175,.05));border:1px solid rgba(54,117,175,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:2}.node.main{left:0;top:135px;width:210px;min-height:120px;border-color:rgba(54,117,175,.25);background:linear-gradient(135deg,rgba(239,100,100,.12),rgba(54,117,175,.05))}.node.n16{left:260px;top:18px}.node.n8{left:500px;top:18px}.node.n63{left:260px;top:220px}.node.n9{left:500px;top:195px}.node.n23{left:500px;top:340px}.node strong{display:block;color:#78bef7;font-size:1.38rem;line-height:1.1;margin-bottom:7px}.node.main strong,.node.final strong{color:#78bef7}.node span{color:var(--muted);font-size:.78rem;line-height:1.35}.diagram-arrow{position:absolute;color:var(--green);font-size:1.32rem;font-weight:400;line-height:1;z-index:3}.a80-16{left:220px;top:90px;transform:rotate(-28deg)}.a16-8{left:475px;top:65px}.a80-63{left:220px;top:240px;transform:rotate(30deg)}.a63-9{left:475px;top:245px}.a63-23{left:465px;top:335px;transform:rotate(54deg)}@media(max-width:900px){.node-diagram{position:relative;width:100%;max-width:700px;height:420px;margin:22px 0 6px}.node{position:relative;left:auto!important;top:auto!important;width:100%!important;min-height:auto}.diagram-arrow{display:none}}.verification-box{margin-top:22px;padding:0;background:none;border:none;border-radius:0}.verification-line{display:grid;grid-template-columns:1.35fr .95fr;gap:18px;align-items:center;padding:18px 22px}.verification-line:not(:last-child){border-bottom:1px solid rgba(255,255,255,.08)}.verification-text{color:var(--muted);line-height:1.62;font-size:.9rem}.verification-result{color:var(--muted);line-height:1.55;font-size:.9rem;padding:14px 16px;border-radius:16px;border:1px solid rgba(54,117,175,.25)}.verification-text b,.verification-result b{color:#fff}@media(max-width:1000px){.verification-line{grid-template-columns:1fr;gap:12px}}@media(max-width:650px){.flow-stats{align-items:flex-start;flex-direction:column;gap:10px}.flow-item{text-align:left;min-width:auto}.flow-arrow{transform:rotate(90deg);margin-left:18px}}.conclusion-panel{margin-top:24px;border-color:rgba(54,117,175,.25);box-shadow:0 18px 45px rgba(0,0,0,.16)}.conclusion-header{padding:18px 22px;background:linear-gradient(135deg,rgba(54,117,175,.12),rgba(54,117,175,.08));border-bottom:1px solid rgba(54,117,175,.25);color:#ffffff;font-weight:400;font-size:1.12rem}.conclusion-body{padding:22px}.conclusion-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:20px;align-items:stretch}.conclusion-alerts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}.conclusion-alert{padding:10px 12px;border-radius:16px;border:1px solid rgba(54,117,175,.25);color:var(--muted);font-weight:400;text-align:center}.conclusion-left h4{margin:0 0 12px;color:#fff;font-size:1rem}.conclusion-list{list-style:none;display:flex;flex-direction:column;gap:9px;margin:0;padding:0}.conclusion-list li{color:var(--muted);font-size:.88rem;line-height:1.55;padding-left:18px;position:relative}.conclusion-list li::before{content:"•";position:absolute;left:0;color:#3675AF;font-weight:400}.fine-box{height:100%;min-height:210px;border-radius:20px;border:1px solid rgba(54,117,175,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px}.fine-amount{font-size:2.2rem;font-weight:400;line-height:1.1}.fine-label{color:var(--solid-red);margin-top:8px;font-weight:400}.extra-measures{margin-top:14px;display:flex;flex-direction:column;gap:8px;width:100%}.extra-measures div{font-size:.84rem;line-height:1.45;padding:9px 10px;border-radius:12px;border:1px solid rgba(255,255,255,.08)}.deadline-note{margin-top:20px;padding:15px 17px;border-radius:16px;background:rgba(54,117,175,.12);border-left:4px solid #78bef7;color:var(--muted);font-size:.9rem;line-height:1.6}.deadline-note b{color:#fff}@media(max-width:900px){.conclusion-grid,.conclusion-alerts{grid-template-columns:1fr}}.topic-panel,.node,.verification-result,.flow-item,.fine-box,.conclusion-alert{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}.topic-panel:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.25);border-color:rgba(120,190,247,.28)}.node:hover,.verification-result:hover,.flow-item:hover,.fine-box:hover,.conclusion-alert:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 14px 30px rgba(0,0,0,.30)}.node:hover{border-color:rgba(120,190,247,.45)}.fine-box:hover{border-color:rgba(255,136,136,.55)}@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{border-right:none;border-bottom:1px solid var(--line)}.header{padding:20px}.content{padding:20px}}@media (max-width:900px){.layout{grid-template-columns:1fr !important}.sidebar{padding:12px !important;overflow-x:auto}.menu{flex-direction:row !important;gap:8px;min-width:max-content}.menu button{min-width:220px}.content{padding:12px !important}.content-card{padding:16px !important;border-radius:18px !important}.header{padding:12px 16px !important}.logo{height:48px !important}.topic-header{padding:14px !important}.decision-intro{padding:12px 14px !important}.flow-stats.one-line{flex-direction:column !important;gap:10px !important}.flow-stats.one-line .flow-arrow{transform:rotate(90deg)}.node-diagram{display:flex !important;flex-direction:column !important;height:auto !important;gap:12px !important;max-width:100% !important}.node{position:relative !important;left:auto !important;top:auto !important;width:100% !important;min-height:auto !important}.diagram-arrow{display:none !important}.verification-line,.conclusion-grid,.conclusion-alerts{grid-template-columns:1fr !important}.fine-amount{font-size:1.8rem !important}}.decision-links{margin-top:10px;display:flex;justify-content:flex-end;align-items:center;gap:10px;font-size:.82rem;color:#c7ced8}.decision-links a{color:#d7dde6;text-decoration:none;font-weight:400;display:flex;align-items:center;gap:6px}.decision-links a:hover{color:#ffffff}.decision-links svg{width:14px;height:14px;opacity:.8}.decision-links span.sep{color:rgba(255,255,255,.18)}.decision-date{color:var(--muted)}.topic-header{cursor:pointer}.topic-body{display:none}.topic-panel.open .topic-body{display:block}.topic-header::after{content:"+";margin-left:auto;color:#78bef7;font-size:1.4rem;font-weight:400}.topic-panel.open .topic-header::after{content:"−"}.conclusion-header{cursor:pointer;display:flex;align-items:center;justify-content:space-between}.conclusion-body{display:none}.conclusion-panel.open .conclusion-body{display:block}.conclusion-header::after{content:"+";color:#78bef7;font-size:1.4rem;font-weight:400}.conclusion-panel.open .conclusion-header::after{content:"−"}:root{--green:#52AB71;--blue:#3675AF;--solid-red:#9E3F3F;--solid-red-soft:rgba(158,63,63,.18);--solid-red-border:rgba(158,63,63,.38)}body{background:#111620 !important}.header{background:#111620 !important;border-bottom:1px solid rgba(255,255,255,.06) !important}.logo{height:58px !important}.topic-header,.conclusion-header{background:#1c2333 !important}.topic-panel,.conclusion-panel{background:#1c2333 !important;box-shadow:0 4px 6px rgba(0,0,0,.1) !important}.topic-panel:hover,.node:hover,.verification-result:hover,.flow-item:hover,.fine-box:hover,.conclusion-alert:hover{transform:none !important;box-shadow:none !important}.topic-header span{color:var(--solid-red) !important;font-weight:400 !important;font-size:.82rem !important;letter-spacing:.2px}.decision-intro{background:linear-gradient(135deg,rgba(54,117,175,.20),rgba(28,35,51,.96)) !important;border-left:4px solid #ffffff !important}.green-note,.deadline-note{background:#242e42 !important;border-left:4px solid #3675AF !important}.node,.node.main,.conclusion-alert,.fine-box{border:1px solid rgba(54,117,175,.25) !important}.conclusion-alert{color:var(--solid-red) !important;border-color:var(--solid-red-border) !important}.fine-amount{color:var(--solid-red) !important}.conclusion-list li::before{color:#3675AF !important}.topic-header::after,.conclusion-header::after,.flow-arrow,.diagram-arrow,.topic-number{color:#3675AF !important}.topic-number{background:rgba(54,117,175,.12) !important;border-color:rgba(54,117,175,.35) !important}.node,.verification-result,.conclusion-alert,.fine-box{background-image:none !important}.conclusion-header,.topic-header,.node,.verification-result,.conclusion-alert,.fine-box{background-image:none !important}.topic-header span,.fine-amount,.fine-label{color:var(--solid-red) !important}.conclusion-alert,.fine-box{border-color:var(--solid-red-border) !important}.conclusion-list li::before{color:var(--solid-red) !important}.green-note,.green-note b{color:#ffffff !important}.d5-page{max-width:1080px;width:100%;background:none;border:none;border-radius:0;min-height:auto;padding:0}.d5-summary-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 22px}.d5-mini{border:1px solid rgba(54,117,175,.25);border-radius:16px;padding:14px 12px;text-align:center}.d5-mini strong{display:block;font-size:1.35rem;color:#78bef7;line-height:1.1;margin-bottom:7px}.d5-mini span{display:block;color:var(--muted);font-size:.82rem;line-height:1.35}.d5-two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.d5-box{padding:10px 11px;color:var(--muted);font-size:.9rem;line-height:1.6}.d5-box-title{color:#fff;font-weight400;margin-bottom:5px;font-size:.96rem}.d5-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}.d5-list li{position:relative;padding-left:18px;color:var(--muted);font-size:.88rem;line-height:1.55}.d5-list li::before{content:"•";position:absolute;left:0;color:#3675AF;font-weight:400}.d5-red{color:#9E3F3F !important;font-weight:400}.d5-obligation-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.d5-obligation{border:1px solid rgba(54,117,175,.25);border-radius:16px;padding:10px 12px;color:var(--muted);font-size:.88rem;line-height:1.55}.d5-obligation b{color:#fff}.d5-fine{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px;align-items:stretch;margin-top:18px}.d5-fine-card{border:1px solid rgba(54,117,175,.25);border-radius:18px;padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.d5-fine-card strong{color:#9E3F3F;font-size:2rem;line-height:1.1;margin-bottom:5px}.d5-fine-card span{color:#9E3F3F;font-size:.92rem;font-weight:400}@media(max-width:900px){.d5-summary-grid,.d5-two-col,.d5-obligation-grid,.d5-fine{grid-template-columns:1fr !important}}.inline-accordion{margin-top:14px;border-top:1px solid rgba(255,255,255,.08)}.inline-accordion details{border:none;background:none}.inline-accordion details+details{border-top:1px solid rgba(255,255,255,.08)}.inline-accordion summary{list-style:none;cursor:pointer;padding:11px 0;color:#ffffff;font-weight:400;font-size:.88rem;display:flex;align-items:center;justify-content:space-between}.inline-accordion summary::-webkit-details-marker{display:none}.inline-accordion summary::after{content:"+";color:#78bef7;font-size:1.15rem;font-weight:400}.inline-accordion details[open] summary::after{content:"−"}.inline-accordion .inline-content{padding:0 0 12px;color:var(--muted);font-size:.86rem;line-height:1.6}.year-breakdown{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08)}.year-breakdown-note{color:var(--muted);font-size:.84rem;line-height:1.65;margin:0 0 14px}.year-breakdown-table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border-radius:14px;border:1px solid rgba(54,117,175,.25)}.year-breakdown-table th,.year-breakdown-table td{padding:10px 9px;text-align:center;border-right:1px solid rgba(54,117,175,.20);border-bottom:1px solid rgba(54,117,175,.20);font-size:.78rem}.year-breakdown-table th{color:#fff;background:#1c2333;font-weight:400}.year-breakdown-table td{color:var(--muted);background:rgba(54,117,175,.04);font-weight:400}.year-breakdown-table td.count{color:#78bef7;font-weight:400}.year-breakdown-table th:last-child,.year-breakdown-table td:last-child{border-right:none}.year-breakdown-table tr:last-child td{border-bottom:none}.year-breakdown-total{color:#78bef7 !important;font-weight:400 !important}@media(max-width:900px){.year-breakdown-scroll{overflow-x:auto}.year-breakdown-table{min-width:900px}}.visual-year-block{margin-top:18px;padding:18px}.year-section-title{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:10px}.year-section-title span{display:block;color:#78bef7;font-size:.76rem;font-weight:400;letter-spacing:.4px;text-transform:uppercase;margin-bottom:4px}.year-section-title h4{color:#fff;font-size:.88rem;line-height:1.35;margin:0}.year-total-pill{white-space:nowrap;border:1px solid rgba(120,190,247,.30);border-radius:999px;color:#78bef7;font-weight:400;font-size:.86rem;padding:8px 12px;background:rgba(54,117,175,.08)}.year-visual-grid{display:grid;grid-template-columns:.55fr 1.45fr;gap:16px;align-items:stretch;margin-top:14px}.year-big-card,.year-bars-card{border:1px solid rgba(54,117,175,.25);border-radius:16px;background:rgba(28,35,51,.66)}.year-big-card{padding:18px;display:flex;flex-direction:column;justify-content:center;text-align:center;min-height:230px}.year-big-label{color:var(--muted);font-size:.86rem;margin-bottom:10px}.year-big-number{color:#78bef7;font-size:1.5rem;line-height:1;font-weight:400}.year-big-sub{color:var(--muted);font-size:.8rem;line-height:1.45;margin-top:10px}.year-bars-card{padding:10px 12px}.year-bars-title{color:#fff;font-weight:400;font-size:.9rem;margin-bottom:10px}.year-bars{display:flex;flex-direction:column;gap:6px}.year-bar-row{display:grid;grid-template-columns:42px 1fr 44px;gap:9px;align-items:center;color:var(--muted);font-size:.78rem}.year-bar-row div{height:9px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden}.year-bar-row i{display:block;height:100%;border-radius:999px;background:#3675AF}.year-bar-row.peak i{background:#78bef7}.year-bar-row b{color:#fff;text-align:right;font-size:.78rem}.year-table-details{margin-top:14px;border-top:1px solid rgba(255,255,255,.08);padding-top:10px}.year-table-details summary{cursor:pointer;color:#fff;font-weight:400;font-size:.86rem;list-style:none;display:flex;justify-content:space-between}.year-table-details summary::-webkit-details-marker{display:none}.year-table-details summary::after{content:"+";color:#78bef7;font-size:1.1rem}.year-table-details[open] summary::after{content:"−"}.method-box{margin-top:14px;padding:14px}.method-title{color:#fff;font-weight:400;font-size:.9rem;margin-bottom:10px}.method-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.method-steps div{display:flex;gap:9px;color:var(--muted);font-size:.78rem;line-height:1.45}.method-steps b{flex:0 0 24px;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#78bef7;border:1px solid rgba(120,190,247,.35);font-size:.75rem}@media(max-width:900px){.year-section-title,.year-visual-grid,.method-steps{grid-template-columns:1fr!important;flex-direction:column}.year-total-pill{width:max-content}}.year-title-centered h4{text-align:center !important;font-size:.88rem !important;font-weight:400 !important;color:white !important;line-height:1.45 !important;margin:0 !important}.year-title-centered{justify-content:center !important;text-align:center !important;margin-bottom:12px !important}.n1-title{color:#fff;font-weight:600;margin-bottom:10px;font-size:.96rem}.n1-case-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.n1-case{border:1px solid rgba(54,117,175,.24);border-radius:17px;padding:16px;background:rgba(54,117,175,.045);color:var(--muted);font-size:.86rem;line-height:1.65}.n1-case.wide{grid-column:1/-1}.n1-case-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:10px}.n1-case h4{margin:0;color:#fff;font-size:.94rem;line-height:1.35}.n1-badge{flex:0 0 auto;border:1px solid rgba(158,63,63,.38);background:rgba(158,63,63,.12);color:#ffffff;border-radius:999px;padding:6px 10px;font-size:.72rem;font-weight:400}.n1-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.n1-metric{border-radius:14px;padding:12px;text-align:center}.n1-metric strong{display:block;color:#78bef7;font-size:1.35rem;line-height:1.1;margin-bottom:6px}.n1-metric span{color:var(--muted);font-size:.76rem;line-height:1.35}.n1-process{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.n1-step{border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px;background:rgba(255,255,255,.035)}.n1-step b{display:block;color:#78bef7;margin-bottom:5px;font-size:.82rem}.n1-step span{color:var(--muted);font-size:.76rem;line-height:1.45}.n1-assessment{margin-top:12px;padding:12px 13px;border-radius:14px;border-left:4px solid var(--solid-red);background:rgba(158,63,63,.11);color:#fff;font-size:.84rem;line-height:1.55}.n1-note{margin:14px 0;padding:14px 15px;border-radius:16px;background:rgba(54,117,175,.12);border-left:4px solid #3675AF;color:#dce6f3;font-size:.86rem;line-height:1.65}.n1-mini-timeline{display:grid;gap:9px;margin-top:12px}.n1-timeline-row{display:grid;grid-template-columns:115px 1fr;gap:12px;border:1px solid rgba(255,255,255,.08);border-radius:13px;padding:11px 12px;background:rgba(255,255,255,.03)}.n1-timeline-date{color:#78bef7;font-weight:400;font-size:.78rem}.n1-timeline-text{color:var(--muted);font-size:.8rem;line-height:1.55}@media(max-width:900px){.n1-case-grid,.n1-metrics,.n1-process{grid-template-columns:1fr!important}.n1-timeline-row{grid-template-columns:1fr!important}}.n1-case b{color:#fff}.n1-split-result{margin-top:14px !important;display:flex !important;flex-direction:row !important;flex-wrap:nowrap !important;align-items:stretch !important;gap:14px !important;width:100% !important}.n1-split-conclusion{flex:1 1 auto !important;min-width:0 !important;padding:14px 16px !important;border-radius:16px !important;border-left:4px solid var(--solid-red) !important;background:rgba(158,63,63,.08) !important;color:#dce6f3 !important;line-height:1.65 !important;font-size:.86rem !important}.n1-split-assessment{flex:0 0 260px !important;width:260px !important;max-width:260px !important;padding:14px 16px !important;border-radius:16px !important;background:rgba(158,63,63,.12) !important;border:1px solid rgba(158,63,63,.35) !important;display:flex !important;flex-direction:column !important;justify-content:center !important;align-items:center !important;text-align:center !important}.n1-split-label{font-size:.76rem !important;font-weight:400 !important;text-transform:uppercase !important;margin-bottom:8px !important}.n1-split-label.red{color:#ffb7b7 !important;letter-spacing:.5px !important}.n1-split-value{color:white !important;font-size:1.22rem !important;font-weight:400 !important;line-height:1.3 !important;text-align:center !important}@media(max-width:650px){.n1-split-result{flex-direction:column !important}.n1-split-assessment{width:100% !important;max-width:none !important;flex:1 1 auto !important}}.n1-investigation{margin-top:8px !important;padding:18px 20px 20px !important}.n1-investigation>.d5-box-title{margin-bottom:18px !important;padding-bottom:12px !important;border-bottom:1px solid rgba(255,255,255,.10) !important}.n1-case-grid{display:block !important}.n1-case{border:1px solid rgba(54,117,175,.28) !important;border-radius:18px !important;background:rgba(28,35,51,.72) !important;padding:20px 22px !important;margin:18px 0 0 !important;box-shadow:0 10px 24px rgba(0,0,0,.12) !important}.n1-case:first-child{margin-top:0 !important;padding:20px 22px !important;border:1px solid rgba(54,117,175,.28) !important}.n1-case.wide{grid-column:auto !important}.n1-case-head{margin-bottom:16px !important}.n1-case h4{font-size:.98rem !important;font-weight:400 !important;color:#fff !important}.n1-case p,.n1-case{line-height:1.78 !important}.n1-metrics,.n1-process,.n1-mini-timeline{margin-top:18px !important;margin-bottom:18px !important}.n1-step,.n1-timeline-row{background:rgba(54,117,175,.035) !important;border-color:rgba(54,117,175,.18) !important}.n1-split-result,.n1-note,.n1-assessment{margin-top:18px !important}.n1-case-head{padding-bottom:12px !important;border-bottom:1px solid rgba(255,255,255,.09) !important}.n1-case h4{display:flex !important;align-items:center !important;gap:10px !important}.n1-case h4::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--solid-red);box-shadow:0 0 0 5px rgba(158,63,63,.14);flex:0 0 auto}.n1-case+.n1-case{margin-top:20px !important}.tariff-check-intro{margin:4px 0 18px;padding:14px 16px;border-radius:16px;background:rgba(54,117,175,.10);border-left:4px solid #3675AF;color:#dce6f3;font-size:.86rem;line-height:1.65}.tariff-flow{position:relative;display:grid;grid-template-columns:1fr;gap:10px;margin:18px 0}.tariff-flow::before{content:"";position:absolute;left:17px;top:18px;bottom:18px;width:2px;background:rgba(120,190,247,.25)}.tariff-flow-step{position:relative;display:grid;grid-template-columns:36px 1fr;gap:13px;align-items:stretch}.tariff-flow-no{width:36px;height:36px;border-radius:50%;background:#1c2333;border:1px solid rgba(120,190,247,.45);color:#78bef7;display:flex;align-items:center;justify-content:center;font-weight:400;font-size:.86rem;z-index:2}.tariff-flow-content{border:1px solid rgba(54,117,175,.22);border-radius:15px;padding:13px 15px;background:rgba(54,117,175,.045)}.tariff-flow-content h5{margin:0 0 6px;color:#fff;font-size:.88rem;font-weight:400}.tariff-flow-content p{margin:0;color:var(--muted);font-size:.80rem;line-height:1.55}.tariff-result-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}.tariff-result-card{border:1px solid rgba(54,117,175,.25);border-radius:15px;padding:14px 10px;text-align:center;background:rgba(54,117,175,.05)}.tariff-result-card strong{display:block;color:#78bef7;font-size:1.42rem;line-height:1.1;margin-bottom:7px;font-weight:400}.tariff-result-card span{display:block;color:var(--muted);font-size:.74rem;line-height:1.38}.tariff-result-card.red{border-color:rgba(158,63,63,.38);background:rgba(158,63,63,.10)}.tariff-result-card.red strong{color:#ffffff}@media(max-width:900px){.tariff-result-row{grid-template-columns:1fr 1fr!important}}@media(max-width:650px){.tariff-result-row{grid-template-columns:1fr!important}}.refund-short-row{grid-template-columns:repeat(3,1fr) !important}.refund-short-row .tariff-result-card strong{font-size:1.38rem}@media(max-width:900px){.refund-short-row{grid-template-columns:1fr!important}}.commission-assessment-table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;margin-bottom:18px}.commission-assessment-table th,.commission-assessment-table td{border-right:1px solid rgba(54,117,175,.20);border-bottom:1px solid rgba(54,117,175,.20);padding:13px 14px;text-align:left;vertical-align:top;font-size:.84rem;line-height:1.55}.commission-assessment-table th{background:#1c2333;color:#fff;font-weight:400}.commission-assessment-table td{color:var(--muted);background:rgba(54,117,175,.035)}.commission-assessment-table th:last-child,.commission-assessment-table td:last-child{border-right:none}.commission-assessment-table tr:last-child td{border-bottom:none}.commission-assessment-table .red-cell{color:#ffb7b7;font-weight:400;background:rgba(158,63,63,.08)}.commission-final-conclusion{margin-top:18px;padding:15px 17px;border-radius:16px;border-left:4px solid var(--solid-red);background:rgba(158,63,63,.12);color:#ffffff;font-size:.9rem;line-height:1.65}.commission-final-title{color:#ffffff;font-size:.78rem;font-weight:400;text-transform:uppercase;letter-spacing:.4px;margin-bottom:5px}@media(max-width:900px){.commission-assessment-table{display:block;overflow-x:auto;min-width:100%}.commission-assessment-table table{min-width:760px}}.complaint-case .n1-case-head{margin-bottom:14px !important}.complaint-lead{margin:0 0 18px;padding:14px 16px;border-radius:16px;background:rgba(54,117,175,.10);border-left:4px solid #3675AF;color:#dce6f3;font-size:.86rem;line-height:1.65}.complaint-timeline{position:relative;margin:16px 0 18px;display:grid;gap:10px}.complaint-timeline::before{content:"";position:absolute;left:118px;top:18px;bottom:18px;width:2px;background:rgba(120,190,247,.22)}.complaint-row{position:relative;display:grid;grid-template-columns:96px 28px 1fr;gap:10px;align-items:flex-start}.complaint-date{color:#78bef7;font-size:.78rem;font-weight:400;line-height:1.35;padding-top:9px;text-align:right}.complaint-dot{width:14px;height:14px;border-radius:50%;margin-top:12px;background:#1c2333;border:2px solid #78bef7;z-index:2;box-shadow:0 0 0 4px rgba(120,190,247,.10)}.complaint-dot.red{border-color:#ffb7b7;box-shadow:0 0 0 4px rgba(158,63,63,.18)}.complaint-text{padding:11px 14px;border-radius:14px;border:1px solid rgba(54,117,175,.20);background:rgba(54,117,175,.035)}.complaint-text b{display:block;color:#fff;font-size:.84rem;margin-bottom:4px}.complaint-text span{display:block;color:var(--muted);font-size:.78rem;line-height:1.55}.complaint-highlight{margin-top:16px;padding:14px 16px;border-radius:16px;background:rgba(158,63,63,.10);border-left:4px solid var(--solid-red)}.complaint-highlight strong{display:block;color:#fff;font-size:.86rem;margin-bottom:5px}.complaint-highlight span{display:block;color:#dce6f3;font-size:.82rem;line-height:1.6}@media(max-width:700px){.complaint-timeline::before{left:13px}.complaint-row{grid-template-columns:28px 1fr}.complaint-date{grid-column:2;text-align:left;padding-top:0;margin-bottom:-4px}.complaint-dot{grid-column:1;grid-row:1 / span 2;margin-top:3px}.complaint-text{grid-column:2}}.complaint-text b{color:#ffffff !important}.complaint-dot.red+.complaint-text{border-color:rgba(158,63,63,.34) !important;background:rgba(158,63,63,.075) !important}.complaint-highlight{margin-top:18px !important;background:rgba(158,63,63,.12) !important;border-left:4px solid var(--solid-red) !important}.commission-assessment-table th{text-align:center !important}.commission-assessment-table td:nth-child(2),.commission-assessment-table td:nth-child(3){text-align:center !important;font-weight:400 !important}.commission-assessment-table td:nth-child(2){color:#ffffff !important;border-left:4px solid white}.commission-assessment-table td:nth-child(3){color:#ffffff !important;border-left:4px solid rgba(158,63,63,.45)}.commission-assessment-table tr:hover td{background-color:rgba(255,255,255,.03)}.commission-assessment-table .current-x-mark{display:block;color:#ffffff;font-size:2.15rem;line-height:1;font-weight:400;margin-bottom:7px}.commission-assessment-table .current-x-text{display:block;color:#ffffff;font-size:.88rem;line-height:1.25;font-weight:400}.commission-assessment-table th:nth-child(2){color:#ffffff !important;border-left:4px solid white}.commission-assessment-table th:nth-child(3){background:rgba(158,63,63,.22) !important;color:#ffffff !important;border-left:4px solid rgba(158,63,63,.65) !important}.company-request-panel{border:1px solid rgba(120,190,247,.34) !important;border-top:4px solid #3675AF !important;background:linear-gradient(180deg,rgba(54,117,175,.08),rgba(28,35,51,.88)) !important}.company-request-panel .topic-header{background:linear-gradient(135deg,rgba(54,117,175,.20),rgba(28,35,51,.96)) !important;border-bottom:1px solid rgba(120,190,247,.24) !important}.company-request-panel .green-note{background:rgba(54,117,175,.13) !important;border-left-color:#78bef7 !important}.investigation-divider{margin:30px 0 22px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}.investigation-divider-card{max-width:560px;min-width:420px;padding:18px 24px;border-radius:22px;border:1px solid rgba(120,190,247,.30);text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.16)}.investigation-divider-card span{display:block;color:#78bef7;font-size:.75rem;font-weight:400;letter-spacing:.5px;text-transform:uppercase;margin-bottom:7px}.investigation-divider-card h3{margin:0;color:#ffffff;font-size:.95rem;font-weight:400;line-height:1.35}.investigation-divider-card p{margin:7px 0 0;color:var(--muted);font-size:.82rem;line-height:1.5}@media(max-width:700px){.investigation-divider{grid-template-columns:1fr;gap:10px}.investigation-divider::before,.investigation-divider::after{display:none}.investigation-divider-card{min-width:0;width:100%;padding:16px}}.company-request-panel{position:relative !important;overflow:hidden !important;border:1px solid rgba(120,190,247,.40) !important;border-top:none !important;background:linear-gradient(180deg,rgba(54,117,175,.13),rgba(28,35,51,.92) 42%,rgba(28,35,51,.76)) !important}.company-request-panel .topic-header{border-bottom:1px solid rgba(120,190,247,.18) !important}.investigation-divider{position:relative;margin:34px 0 26px !important;display:block !important}.investigation-divider::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px}.investigation-divider::after{display:none !important}.investigation-divider-card{position:relative;z-index:2;max-width:820px !important;min-width:0 !important;margin:0 auto;padding:24px 28px 22px !important;border-radius:26px !important;border:1px solid rgba(120,190,247,.36) !important;background:#1c2333 !important;box-shadow:0 20px 50px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.06) !important}.divider-icon{width:46px;height:46px;margin:0 auto 10px;border-radius:18px;border:1px solid rgba(120,190,247,.38);background:rgba(120,190,247,.10);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='%2378bef7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m21 21-4.3-4.3'/%3E%3Cpath d='M8 11h6'/%3E%3Cpath d='M11 8v6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center}.investigation-divider-card p{max-width:680px;margin:8px auto 0 !important}.investigation-map{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}#investigation-menu .investigation-map{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}.investigation-map b{display:block;color:#78bef7;font-size:.78rem;margin-bottom:4px}.investigation-map em{display:block;color:#dce6f3;font-style:normal;font-size:.74rem;line-height:1.3;font-weight:400}.investigation-topic{position:relative !important;border-left:4px solid #ffffff !important;border-color:rgba(54,117,175,.30) !important;background:linear-gradient(180deg,rgba(54,117,175,.075),rgba(28,35,51,.90)) !important}.investigation-topic .topic-header{background:linear-gradient(90deg,rgba(54,117,175,.18),rgba(28,35,51,.96)) !important}.final-assessment-panel{border:1px solid rgba(120,190,247,.40) !important;border-left:4px !important}.final-assessment-panel .conclusion-header{background:linear-gradient(135deg,rgba(54,117,175,.20),rgba(28,35,51,.96)) !important;color:#ffffff !important}@media(max-width:400px){.investigation-map{grid-template-columns:1fr 1fr}}@media(max-width:520px){.investigation-map{grid-template-columns:1fr}.investigation-divider-card{padding:20px 16px !important}}.investigation-map-item{border:1px solid rgba(120,190,247,.32) !important;border-radius:14px !important;padding:11px 8px !important;background:rgba(255,255,255,.045) !important;cursor:pointer !important;transition:background .2s ease,border-color .2s ease,transform .2s ease !important}.investigation-map-item:hover{background:rgba(54,117,175,.14) !important;border-color:rgba(120,190,247,.65) !important;transform:translateY(-2px) !important}#tariffs-section,#refund-section,#procedures-section,#final-assessment-section{scroll-margin-top:24px}.investigation-map-item.active{background:rgba(54,117,175,.22) !important;border-color:rgba(120,190,247,.85) !important}.back-to-investigation-map{display:inline-flex;align-items:center;gap:6px;margin:0 0 16px;padding:8px 12px;border-radius:999px;border:1px solid rgba(120,190,247,.35);background:rgba(54,117,175,.12);color:#dce6f3;font-family:inherit;font-size:.78rem;cursor:pointer}.back-to-investigation-map:hover{background:rgba(54,117,175,.22);border-color:rgba(120,190,247,.70);color:#ffffff}.back-to-investigation-footer{display:flex;justify-content:flex-end;margin-top:22px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}.back-to-investigation-map{display:inline-flex!important;align-items:center!important;gap:6px!important;padding:0!important;background:none!important;border:none!important;border-radius:0!important;color:#aeb9c8!important;font-size:.80rem!important;box-shadow:none!important;text-decoration:none!important;transition:color .2s ease,transform .2s ease!important}.back-to-investigation-map::before{content:"↑";font-size:.9rem}.back-to-investigation-map:hover{color:#ffffff!important;transform:translateX(-2px)!important}.final-assessment-panel{position:relative !important;border:1px solid rgba(54,117,175,.30) !important;border-left:4px solid rgba(54,117,175,.30) !important;border-right:1px solid rgba(54,117,175,.30) !important;background:linear-gradient(180deg,rgba(54,117,175,.075),rgba(28,35,51,.90)) !important}.final-assessment-panel .conclusion-header.topic-header{display:flex !important;align-items:center !important;gap:15px !important;padding:20px 22px !important;background:linear-gradient(90deg,rgba(54,117,175,.18),rgba(28,35,51,.96)) !important;border-bottom:1px solid rgba(255,255,255,.08) !important}.final-assessment-panel .conclusion-header.topic-header h3{margin:0 !important;color:#ffffff !important;font-size:.95rem !important;font-weight:400 !important}.final-assessment-panel .conclusion-header.topic-header::after{margin-left:auto !important}.final-assessment-panel.open .conclusion-header.topic-header::after{content:"−" !important}.current-conclusion-topic{position:relative !important;border-left:4px solid #ffffff !important;border-color:rgba(54,117,175,.30) !important;background:linear-gradient(180deg,rgba(54,117,175,.075),rgba(28,35,51,.90)) !important}.current-conclusion-topic .topic-header{background:linear-gradient(90deg,rgba(54,117,175,.18),rgba(28,35,51,.96)) !important;border-bottom:1px solid rgba(255,255,255,.08) !important}.current-conclusion-topic .topic-header::before{content:"";width:34px;height:34px;border-radius:14px;border:1px solid rgba(158,63,63,.55);background:rgba(158,63,63,.10);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23c95b5b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6'/%3E%3Cpath d='M8 13h8'/%3E%3Cpath d='M8 17h6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;flex:0 0 auto}.current-conclusion-topic.open .topic-body{display:block !important}.current-conclusion-topic .conclusion-grid{margin:0 !important}.decision-topic-icon svg{width:18px;height:18px;display:block}.procedure-graph{position:relative;max-width:900px;min-height:455px;margin:24px auto 10px;padding:0 18px}.procedure-connectors{position:absolute;left:0;top:0;width:100%;height:430px;pointer-events:none;overflow:visible;z-index:1}.procedure-connectors .connector{fill:none;stroke:rgba(120,190,247,.55);stroke-width:2.2;stroke-linecap:round;marker-end:url(#arrowHeadProc)}.procedure-connectors marker path{fill:rgba(120,190,247,.75)}.procedure-node{position:relative;z-index:2;width:220px;min-height:90px;height:90px;padding:10px 12px;border-radius:18px;border:1px solid rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95));box-shadow:0 12px 26px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.procedure-node strong{display:block;color:#78bef7;font-size:1.32rem;line-height:1;font-weight:400;margin-bottom:5px}.procedure-node span{display:block;color:var(--muted);font-size:.75rem;line-height:1.35}.procedure-main{margin:0 auto 76px;border-color:rgba(120,190,247,.48);background:linear-gradient(180deg,rgba(54,117,175,.18),rgba(28,35,51,.96))}.procedure-row{display:grid;align-items:center;justify-items:center}.procedure-row.two{grid-template-columns:1fr 1fr;gap:160px;margin-bottom:62px}.procedure-row.three{grid-template-columns:repeat(3,220px);justify-content:end;gap:36px}.procedure-final{border-color:rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95))}.procedure-final strong{color:#78bef7}@media(max-width:900px){.procedure-graph{min-height:auto;padding:0;display:flex;flex-direction:column;gap:12px;margin:18px 0 8px}.procedure-connectors{display:none}.procedure-main{margin:0}.procedure-row.two,.procedure-row.three{grid-template-columns:1fr!important;gap:12px!important;margin:0!important}.procedure-node{width:100%;min-height:92px;height:auto}}.complaint-details{margin:16px 0 18px;border:1px solid rgba(120,190,247,.32);border-radius:18px;background:linear-gradient(180deg,rgba(54,117,175,.08),rgba(28,35,51,.78));overflow:hidden}.complaint-details summary{list-style:none;cursor:pointer;padding:15px 18px;display:flex;align-items:center;gap:12px;color:#ffffff;font-size:.9rem;font-weight:400;border-bottom:1px solid rgba(255,255,255,.08);user-select:none}.complaint-details summary::-webkit-details-marker{display:none}.complaint-details summary::before{content:"";width:34px;height:34px;flex:0 0 auto;border-radius:14px;border:1px solid rgba(120,190,247,.38);background:rgba(54,117,175,.14);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%2378bef7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 6h13'/%3E%3Cpath d='M8 12h13'/%3E%3Cpath d='M8 18h13'/%3E%3Cpath d='M3 6h.01'/%3E%3Cpath d='M3 12h.01'/%3E%3Cpath d='M3 18h.01'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center}.complaint-details summary::after{content:"+";margin-left:auto;color:#78bef7;font-size:1.35rem;line-height:1}.complaint-details[open] summary::after{content:"−"}.complaint-details-hint{display:block;color:var(--muted);font-size:.76rem;line-height:1.35;margin-top:3px}.complaint-details-content{padding:16px 18px 18px}.complaint-details .complaint-timeline{margin:0}.refund-branch-graph{position:relative;width:100%;max-width:900px;min-height:390px;margin:22px auto 8px}.refund-branch-lines{position:absolute;inset:0;width:100%;height:390px;pointer-events:none;z-index:1;overflow:visible}.refund-line{fill:none;stroke:rgba(120,190,247,.58);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#refundArrow)}.refund-branch-lines marker path{fill:rgba(120,190,247,.82)}.refund-node{position:absolute;z-index:2;width:210px;min-height:90px;padding:11px 13px;border-radius:18px;border:1px solid rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95));box-shadow:0 12px 26px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.refund-node strong{display:block;color:#78bef7;font-size:1.32rem;line-height:1;font-weight:400;margin-bottom:6px}.refund-node span{display:block;color:var(--muted);font-size:.74rem;line-height:1.35}.refund-node em{color:#dce6f3;font-style:normal}.refund-node b{color:#ffffff;font-weight:400}.refund-main{left:0;top:150px;border-color:rgba(120,190,247,.48);background:linear-gradient(180deg,rgba(54,117,175,.18),rgba(28,35,51,.96))}.refund-n867{left:250px;top:55px}.refund-n539{left:250px;top:245px}.refund-n142{left:500px;top:10px}.refund-n725{left:500px;top:115px}.refund-n117{left:730px;top:110px;width:170px;min-height:130px}.refund-n117 strong{color:#78bef7}@media(max-width:900px){.refund-branch-graph{min-height:auto;display:flex;flex-direction:column;gap:12px;margin:18px 0 8px}.refund-branch-lines{display:none}.refund-node{position:relative;left:auto!important;top:auto!important;width:100%!important;min-height:86px}}#d43-decision-section.current-conclusion-topic{margin-top:22px !important;position:relative !important;border-left:4px solid #ffffff !important;border-color:rgba(54,117,175,.30) !important;background:linear-gradient(180deg,rgba(54,117,175,.075),rgba(28,35,51,.90)) !important}#d43-decision-section.current-conclusion-topic .topic-header{display:flex !important;align-items:center !important;gap:15px !important;padding:20px 22px !important;background:linear-gradient(90deg,rgba(54,117,175,.18),rgba(28,35,51,.96)) !important;border-bottom:1px solid rgba(255,255,255,.08) !important}#d43-decision-section.current-conclusion-topic .topic-body{padding:22px !important}#d43-decision-section.current-conclusion-topic.open .topic-body{display:block !important}#d43-decision-section.current-conclusion-topic .topic-header h3{margin:0 !important;color:#ffffff !important;font-size:.95rem !important;font-weight:400 !important}.company-request-panel>.topic-header::before{content:"";width:34px;height:34px;border-radius:14px;border:1px solid rgba(120,190,247,.55);background:rgba(54,117,175,.14);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%2378bef7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6'/%3E%3Cpath d='M8 13h8'/%3E%3Cpath d='M8 17h6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;flex:0 0 auto}#d43-final-assessment-section .commission-assessment-table th:nth-child(2){background:rgba(158,63,63,.22) !important;color:#ffffff !important;border-left:4px solid rgba(158,63,63,.65) !important}#d43-final-assessment-section .commission-assessment-table td:nth-child(2){color:#ffffff !important;background:rgba(158,63,63,.08) !important;border-left:4px solid rgba(158,63,63,.45) !important}#d43-final-assessment-section .commission-assessment-table th:nth-child(1),#d43-final-assessment-section .commission-assessment-table td:nth-child(1){border-right:none !important}#final-assessment-section.final-assessment-panel{border:1px solid rgba(54,117,175,.30) !important;border-left:4px solid rgba(54,117,175,.30) !important;border-right:1px solid rgba(54,117,175,.30) !important;background:linear-gradient(180deg,rgba(54,117,175,.075),rgba(28,35,51,.90)) !important}#final-assessment-section.final-assessment-panel .topic-header{display:flex !important;align-items:center !important;gap:15px !important;padding:20px 22px !important;background:linear-gradient(90deg,rgba(54,117,175,.18),rgba(28,35,51,.96)) !important;border-bottom:1px solid rgba(255,255,255,.08) !important;cursor:pointer !important}#final-assessment-section.final-assessment-panel .topic-header h3{margin:0 !important;color:#ffffff !important;font-size:.95rem !important;font-weight:400 !important}#final-assessment-section.final-assessment-panel .topic-header::after{content:"+" !important;margin-left:auto !important;color:#78bef7 !important;font-size:1.4rem !important;font-weight:400 !important}#final-assessment-section.final-assessment-panel.open .topic-header::after{content:"−" !important}#final-assessment-section.final-assessment-panel .conclusion-body{display:none !important}#final-assessment-section.final-assessment-panel.open .conclusion-body{display:block !important}.procedure-graph{position:relative;max-width:900px;min-height:455px;margin:24px auto 10px;padding:0 18px}.procedure-connectors{position:absolute;left:0;top:0;width:100%;height:430px;pointer-events:none;overflow:visible;z-index:1}.procedure-connectors .connector{fill:none;stroke:rgba(120,190,247,.55);stroke-width:2.2;stroke-linecap:round;marker-end:url(#arrowHeadProc)}.procedure-connectors marker path{fill:rgba(120,190,247,.75)}.procedure-node{position:relative;z-index:2;width:220px;min-height:90px;height:90px;padding:10px 12px;border-radius:18px;border:1px solid rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95));box-shadow:0 12px 26px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.procedure-node strong{display:block;color:#78bef7;font-size:1.32rem;line-height:1;font-weight:400;margin-bottom:5px}.procedure-node span{display:block;color:var(--muted);font-size:.75rem;line-height:1.35}.procedure-main{margin:0 auto 76px;border-color:rgba(120,190,247,.48);background:linear-gradient(180deg,rgba(54,117,175,.18),rgba(28,35,51,.96))}.procedure-row{display:grid;align-items:center;justify-items:center}.procedure-row.two{grid-template-columns:1fr 1fr;gap:160px;margin-bottom:62px}.procedure-row.three{grid-template-columns:repeat(3,220px);justify-content:end;gap:36px}.procedure-final{border-color:rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95))}.procedure-final strong{color:#78bef7}@media(max-width:900px){.procedure-graph{min-height:auto;padding:0;display:flex;flex-direction:column;gap:12px;margin:18px 0 8px}.procedure-connectors{display:none}.procedure-main{margin:0}.procedure-row.two,.procedure-row.three{grid-template-columns:1fr!important;gap:12px!important;margin:0!important}.procedure-node{width:100%;min-height:92px;height:auto}}.refund-branch-graph{position:relative;width:100%;max-width:900px;min-height:390px;margin:22px auto 8px}.refund-branch-lines{position:absolute;inset:0;width:100%;height:390px;pointer-events:none;z-index:1;overflow:visible}.refund-line{fill:none;stroke:rgba(120,190,247,.58);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#refundArrow)}.refund-branch-lines marker path{fill:rgba(120,190,247,.82)}.refund-node{position:absolute;z-index:2;width:210px;min-height:90px;padding:11px 13px;border-radius:18px;border:1px solid rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95));box-shadow:0 12px 26px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.refund-node strong{display:block;color:#78bef7;font-size:1.32rem;line-height:1;font-weight:400;margin-bottom:6px}.refund-node span{display:block;color:var(--muted);font-size:.74rem;line-height:1.35}.refund-node em{color:#dce6f3;font-style:normal}.refund-node b{color:#ffffff;font-weight:400}.refund-main{left:0;top:150px;border-color:rgba(120,190,247,.48);background:linear-gradient(180deg,rgba(54,117,175,.18),rgba(28,35,51,.96))}.refund-n867{left:250px;top:55px}.refund-n539{left:250px;top:245px}.refund-n142{left:500px;top:10px}.refund-n725{left:500px;top:115px}.refund-n117{left:730px;top:110px;width:170px;min-height:130px}.refund-n117 strong{color:#78bef7}@media(max-width:900px){.refund-branch-graph{min-height:auto;display:flex;flex-direction:column;gap:12px;margin:18px 0 8px}.refund-branch-lines{display:none}.refund-node{position:relative;left:auto!important;top:auto!important;width:100%!important;min-height:86px}}#final-assessment-section.final-assessment-panel{border-left:4px solid rgba(54,117,175,.30) !important;border-right:1px solid rgba(54,117,175,.30) !important}.procedure-graph{position:relative;max-width:900px;min-height:455px;margin:24px auto 10px;padding:0 18px}.procedure-connectors{position:absolute;left:0;top:0;width:100%;height:430px;pointer-events:none;overflow:visible;z-index:1}.procedure-connectors .connector{fill:none;stroke:rgba(120,190,247,.55);stroke-width:2.2;stroke-linecap:round;marker-end:url(#arrowHeadProc)}.procedure-connectors marker path{fill:rgba(120,190,247,.75)}.procedure-node{position:relative;z-index:2;width:220px;min-height:90px;height:90px;padding:10px 12px;border-radius:18px;border:1px solid rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95));box-shadow:0 12px 26px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.procedure-node strong{display:block;color:#78bef7;font-size:1.32rem;line-height:1;font-weight:400;margin-bottom:5px}.procedure-node span{display:block;color:var(--muted);font-size:.75rem;line-height:1.35}.procedure-main{margin:0 auto 76px;border-color:rgba(120,190,247,.48);background:linear-gradient(180deg,rgba(54,117,175,.18),rgba(28,35,51,.96))}.procedure-row{display:grid;align-items:center;justify-items:center}.procedure-row.two{grid-template-columns:1fr 1fr;gap:160px;margin-bottom:62px}.procedure-row.three{grid-template-columns:repeat(3,220px);justify-content:end;gap:36px}.procedure-final{border-color:rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95))}.procedure-final strong{color:#78bef7}@media(max-width:900px){.procedure-graph{min-height:auto;padding:0;display:flex;flex-direction:column;gap:12px;margin:18px 0 8px}.procedure-connectors{display:none}.procedure-main{margin:0}.procedure-row.two,.procedure-row.three{grid-template-columns:1fr!important;gap:12px!important;margin:0!important}.procedure-node{width:100%;min-height:92px;height:auto}}.procedure-graph{max-width:900px !important;min-height:462px !important;padding:0 !important}.procedure-connectors{height:455px !important}.procedure-connectors .connector{stroke:rgba(120,190,247,.62) !important;stroke-width:2 !important;stroke-linecap:round !important;stroke-linejoin:round !important;marker-end:url(#arrowHeadProc) !important}.procedure-connectors marker path{fill:rgba(120,190,247,.86) !important}.procedure-node{width:240px !important;height:104px !important;min-height:104px !important}.procedure-main{margin:0 auto 76px !important}.procedure-row.two{width:640px !important;margin:0 auto 62px !important;grid-template-columns:240px 240px !important;gap:160px !important}.procedure-row.three{width:792px !important;margin:0 auto !important;grid-template-columns:240px 240px 240px !important;gap:36px !important}@media(max-width:900px){.procedure-graph{min-height:auto !important;padding:0 !important}.procedure-node{width:100% !important;height:auto !important;min-height:92px !important}.procedure-row.two,.procedure-row.three{width:100% !important}}.refund-branch-graph{position:relative;width:100%;max-width:900px;min-height:390px;margin:22px auto 8px}.refund-branch-lines{position:absolute;inset:0;width:100%;height:390px;pointer-events:none;z-index:1;overflow:visible}.refund-line{fill:none;stroke:rgba(120,190,247,.58);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#refundArrow)}.refund-branch-lines marker path{fill:rgba(120,190,247,.82)}.refund-node{position:absolute;z-index:2;width:210px;min-height:90px;padding:11px 13px;border-radius:18px;border:1px solid rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95));box-shadow:0 12px 26px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.refund-node strong{display:block;color:#78bef7;font-size:1.32rem;line-height:1;font-weight:400;margin-bottom:6px}.refund-node span{display:block;color:var(--muted);font-size:.74rem;line-height:1.35}.refund-node em{color:#dce6f3;font-style:normal}.refund-node b{color:#ffffff;font-weight:400}.refund-main{left:0;top:150px;border-color:rgba(120,190,247,.48);background:linear-gradient(180deg,rgba(54,117,175,.18),rgba(28,35,51,.96))}.refund-n867{left:250px;top:55px}.refund-n539{left:250px;top:245px}.refund-n142{left:500px;top:10px}.refund-n725{left:500px;top:115px}.refund-n117{left:730px;top:110px;width:170px;min-height:130px}.refund-n117 strong{color:#78bef7}@media(max-width:900px){.refund-branch-graph{min-height:auto;display:flex;flex-direction:column;gap:12px;margin:18px 0 8px}.refund-branch-lines{display:none}.refund-node{position:relative;left:auto!important;top:auto!important;width:100%!important;min-height:86px}}.conclusion-header{font-size:.98rem !important;font-weight:400 !important}.fine-amount{font-size:2rem !important;font-weight:400 !important}.fine-label{font-size:.92rem !important;font-weight:400 !important}.topic-header h3{font-size:.95rem !important;font-weight:400 !important}.year-breakdown{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08)}.year-breakdown-note{color:var(--muted);font-size:.84rem;line-height:1.65;margin:0 0 14px}.year-breakdown-table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border-radius:14px;border:1px solid rgba(54,117,175,.25)}.year-breakdown-table th,.year-breakdown-table td{padding:10px 9px;text-align:center;border-right:1px solid rgba(54,117,175,.20);border-bottom:1px solid rgba(54,117,175,.20);font-size:.78rem}.year-breakdown-table th{color:#fff;background:#1c2333;font-weight:400}.year-breakdown-table td{color:var(--muted);background:rgba(54,117,175,.04);font-weight:400}.year-breakdown-table td.count{color:#78bef7;font-weight:400}.year-breakdown-table th:last-child,.year-breakdown-table td:last-child{border-right:none}.year-breakdown-table tr:last-child td{border-bottom:none}.year-breakdown-total{color:#78bef7 !important;font-weight:400 !important}@media(max-width:900px){.year-breakdown-scroll{overflow-x:auto}.year-breakdown-table{min-width:900px}}.year-title-centered h4{text-align:center !important;font-size:.88rem !important;font-weight:400 !important;color:white !important;line-height:1.45 !important;margin:0 !important}.year-title-centered{justify-content:center !important;text-align:center !important;margin-bottom:12px !important}.n1-investigation{margin-top:18px;padding:18px}.n1-title{color:#fff;font-weight:600;margin-bottom:10px;font-size:.96rem}.n1-case-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.n1-case{border:1px solid rgba(54,117,175,.24);border-radius:17px;padding:16px;background:rgba(54,117,175,.045);color:var(--muted);font-size:.86rem;line-height:1.65}.n1-case.wide{grid-column:1/-1}.n1-case-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:10px}.n1-case h4{margin:0;color:#fff;font-size:.85rem;line-height:1.35}.n1-badge{flex:0 0 auto;border:1px solid rgba(158,63,63,.38);background:rgba(158,63,63,.12);border-radius:999px;padding:6px 10px;font-size:.72rem;font-weight:400}.n1-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.n1-metric{border-radius:14px;padding:12px;text-align:center}.n1-metric strong{display:block;color:#78bef7;font-size:1rem;line-height:1.1;margin-bottom:6px}.n1-metric span{color:var(--muted);font-size:.76rem;line-height:1.35}.n1-process{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.n1-step{border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px;background:rgba(255,255,255,.035)}.n1-step b{display:block;color:#78bef7;margin-bottom:5px;font-size:.82rem}.n1-step span{color:var(--muted);font-size:.76rem;line-height:1.45}.n1-assessment{margin-top:12px;padding:12px 13px;border-radius:14px;border-left:4px solid var(--solid-red);background:rgba(158,63,63,.11);color:#dce6f3;font-size:.86rem;line-height:1.55}.n1-note{margin:14px 0;padding:14px 15px;border-radius:16px;background:rgba(54,117,175,.12);border-left:4px solid #3675AF;color:#dce6f3;font-size:.86rem;line-height:1.65}.n1-mini-timeline{display:grid;gap:9px;margin-top:12px}.n1-timeline-row{display:grid;grid-template-columns:115px 1fr;gap:12px;border:1px solid rgba(255,255,255,.08);border-radius:13px;padding:11px 12px;background:rgba(255,255,255,.03)}.n1-timeline-date{color:#78bef7;font-weight:400;font-size:.78rem}.n1-timeline-text{color:var(--muted);font-size:.8rem;line-height:1.55}@media(max-width:900px){.n1-case-grid,.n1-metrics,.n1-process{grid-template-columns:1fr!important}.n1-timeline-row{grid-template-columns:1fr!important}}.n1-case b{color:#fff}.n1-split-result{margin-top:14px !important;display:flex !important;flex-direction:row !important;flex-wrap:nowrap !important;align-items:stretch !important;gap:14px !important;width:100% !important}.n1-split-conclusion{flex:1 1 auto !important;min-width:0 !important;padding:14px 16px !important;border-radius:16px !important;color:#dce6f3 !important;line-height:1.65 !important;font-size:.86rem !important}.n1-split-assessment{flex:0 0 260px !important;width:260px !important;max-width:260px !important;padding:14px 16px !important;border-radius:16px !important;display:flex !important;flex-direction:column !important;justify-content:center !important;align-items:center !important;text-align:center !important}.n1-split-label{color:#ffffff !important;letter-spacing:.5px !important;font-size:.76rem !important;font-weight:400 !important;text-transform:uppercase !important;margin-bottom:8px !important}.n1-split-label.red{color:#ffffff !important;letter-spacing:.5px !important}.n1-split-value{color:#ffffff !important;letter-spacing:.5px !important;font-size:.75rem !important;font-weight:800 !important;padding:14px 16px !important}@media(max-width:650px){.n1-split-result{ს flex-direction:column !important}.n1-split-assessment{width:100% !important;max-width:none !important;flex:1 1 auto !important}}.n1-investigation>.d5-box-title{margin-bottom:10px !important;padding-bottom:12px !important;border-bottom:1px solid rgba(255,255,255,.10) !important}.n1-case-grid{display:block !important}.n1-case{border:1px solid rgba(54,117,175,.28) !important;border-radius:18px !important;background:rgba(28,35,51,.72) !important;padding:20px 22px !important;margin:18px 0 0 !important;box-shadow:0 10px 24px rgba(0,0,0,.12) !important}.n1-case:first-child{margin-top:0 !important;padding:20px 22px !important;border:1px solid rgba(54,117,175,.28) !important}.n1-case.wide{grid-column:auto !important}.n1-case-head{margin-bottom:16px !important}.n1-case h4{font-size:.85rem !important;font-weight:400 !important;color:#fff !important}.n1-case p,.n1-case{line-height:1.78 !important}.n1-metrics,.n1-process,.n1-mini-timeline{margin-top:18px !important;margin-bottom:18px !important}.n1-step,.n1-timeline-row{background:rgba(54,117,175,.035) !important;border-color:rgba(54,117,175,.18) !important}.n1-split-result,.n1-note,.n1-assessment{margin-top:18px !important}.procedure-graph{position:relative;max-width:900px;min-height:455px;margin:24px auto 10px;padding:0 18px}.procedure-connectors{position:absolute;left:0;top:0;width:100%;height:430px;pointer-events:none;overflow:visible;z-index:1}.procedure-connectors .connector{fill:none;stroke:rgba(120,190,247,.55);stroke-width:2.2;stroke-linecap:round;marker-end:url(#arrowHeadProc)}.procedure-connectors marker path{fill:rgba(120,190,247,.75)}.procedure-node{position:relative;z-index:2;width:220px;min-height:90px;height:90px;padding:10px 12px;border-radius:18px;border:1px solid rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95));box-shadow:0 12px 26px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.procedure-node strong{display:block;color:#78bef7;font-size:1.32rem;line-height:1;font-weight:400;margin-bottom:5px}.procedure-node span{display:block;color:var(--muted);font-size:.75rem;line-height:1.35}.procedure-main{margin:0 auto 76px;border-color:rgba(120,190,247,.48);background:linear-gradient(180deg,rgba(54,117,175,.18),rgba(28,35,51,.96))}.procedure-row{display:grid;align-items:center;justify-items:center}.procedure-row.two{grid-template-columns:1fr 1fr;gap:160px;margin-bottom:62px}.procedure-row.three{grid-template-columns:repeat(3,220px);justify-content:end;gap:36px}.procedure-final{border-color:rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95))}.procedure-final strong{color:#78bef7}@media(max-width:900px){.procedure-graph{min-height:auto;padding:0;display:flex;flex-direction:column;gap:12px;margin:18px 0 8px}.procedure-connectors{display:none}.procedure-main{margin:0}.procedure-row.two,.procedure-row.three{grid-template-columns:1fr!important;gap:12px!important;margin:0!important}.procedure-node{width:100%;min-height:92px;height:auto}}.procedure-connectors .connector{stroke:rgba(120,190,247,.72) !important;stroke-width:2 !important;stroke-linecap:square !important;stroke-linejoin:miter !important}.procedure-connectors marker path{fill:rgba(120,190,247,.92) !important}.procedure-final{border-color:rgba(120,190,247,.30) !important;background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95)) !important}.procedure-final strong{color:#78bef7 !important}.refund-branch-graph{position:relative;width:100%;max-width:900px;min-height:390px;margin:22px auto 8px}.refund-branch-lines{position:absolute;inset:0;width:100%;height:390px;pointer-events:none;z-index:1;overflow:visible}.refund-line{fill:none;stroke:rgba(120,190,247,.58);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#refundArrow)}.refund-branch-lines marker path{fill:rgba(120,190,247,.82)}.refund-node{position:absolute;z-index:2;width:210px;min-height:90px;padding:11px 13px;border-radius:18px;border:1px solid rgba(120,190,247,.30);background:linear-gradient(180deg,rgba(54,117,175,.10),rgba(28,35,51,.95));box-shadow:0 12px 26px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.04);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.refund-node strong{display:block;color:#78bef7;font-size:1.32rem;line-height:1;font-weight:400;margin-bottom:6px}.refund-node span{display:block;color:var(--muted);font-size:.74rem;line-height:1.35}.refund-node em{color:#dce6f3;font-style:normal}.refund-node b{color:#ffffff;font-weight:400}.refund-main{left:0;top:150px;border-color:rgba(120,190,247,.48);background:linear-gradient(180deg,rgba(54,117,175,.18),rgba(28,35,51,.96))}.refund-n867{left:250px;top:55px}.refund-n539{left:250px;top:245px}.refund-n142{left:500px;top:10px}.refund-n725{left:500px;top:115px}.refund-n117{left:730px;top:110px;width:170px;min-height:130px}.refund-n117 strong{color:#78bef7}@media(max-width:900px){.refund-branch-graph{min-height:auto;display:flex;flex-direction:column;gap:12px;margin:18px 0 8px}.refund-branch-lines{display:none}.refund-node{position:relative;left:auto!important;top:auto!important;width:100%!important;min-height:86px}}
+  
+/* Flow cards for tariff verification metrics */
+.d43-flow-metrics{display:grid!important;grid-template-columns:1fr 34px 1fr 34px 1fr!important;gap:0!important;align-items:center!important;margin:12px 0 16px!important}.d43-flow-card{min-height:74px!important;border:1px solid rgba(120,190,247,.24)!important;border-radius:13px!important;background:rgba(54,117,175,.045)!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;text-align:center!important;padding:9px 10px!important;box-shadow:none!important}.d43-flow-card strong{display:block!important;color:#78bef7!important;font-size:1.22rem!important;line-height:1.05!important;font-weight:400!important;margin-bottom:5px!important}.d43-flow-card span{display:block!important;color:#dce6f3!important;font-size:.70rem!important;line-height:1.28!important}.d43-flow-card.problem{border-color:rgba(158,63,63,.34)!important;background:rgba(158,63,63,.075)!important}.d43-flow-card.problem strong{color:#ffffff!important}.d43-flow-arrow{display:flex!important;align-items:center!important;justify-content:center!important;color:#78bef7!important;font-size:1.15rem!important;line-height:1!important;opacity:.82!important}.d43-flow-arrow::before{content:"→"}.d43-flow-caption{margin-top:4px;color:var(--muted);font-size:.70rem;line-height:1.35;text-align:center}@media(max-width:900px){.d43-flow-metrics{grid-template-columns:1fr!important;gap:7px!important}.d43-flow-arrow{height:16px!important;font-size:1.05rem!important;transform:rotate(90deg)!important}.d43-flow-card{min-height:64px!important}}
+</style>
+</head>
+<body>
+<header class="header">
+<div class="header-inner">
+<img alt="GNERC Logo" class="logo" src="logo.svg"/>
+<h1>
+     GWP - გადაწყვეტილების შესრულების შეფასება
+    </h1>
+</div>
+</header>
+<div class="layout">
+<aside class="sidebar">
+<div class="menu">
+<button class="active" data-target="current">
+<span>
+       01
+      </span>
+      მიმდინარე საკითხი
+     </button>
+<button data-target="d43">
+<span>
+       02
+      </span>
+      გადაწყვეტილება №43/5 | 14.11.2024
+     </button>
+<button data-target="d5">
+<span>
+       03
+      </span>
+      გადაწყვეტილება №5/1 | 08.02.2024
+     </button>
+</div>
+</aside>
+<main class="content">
+<section class="section active" id="current">
+<div class="content-card d43-page">
+<div class="decision-intro">
+<h2>
+        მიმდინარე საკითხი
+       </h2>
+<p>
+        კომისიამ უნდა შეაფასოს შეასრულა თუ არა კომპნიამ 08.02.2024 წლის №5/1 გადაწყვეტილებით განსაზღვრული ვალდებულებები
+       </p>
+<div class="decision-links">
+<a href="project.pdf" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z">
+</path>
+<path d="M14 2v6h6">
+</path>
+</svg>
+         გადაწყვეტილების პროექტი
+        </a>
+</div>
+</div>
+<div class="topic-panel open company-request-panel">
+<div class="topic-header">
+<div>
+<h3>
+          კომპანიის მოთხოვნა და წარმოდგენილი შედეგი
+         </h3>
+</div>
+</div>
+<div class="topic-body">
+<div class="green-note">
+         2025 წლის 30 ოქტომბრის №OG25-1149317 წერილით, კომპანიამ მოითხოვა კომისიის №5/1 გადაწყვეტილების მე-5 და მე-6 პუნქტებით გათვალისწინებული ვალდებულებების შესრულებულად ჩათვლა
+        </div>
+<div class="d5-box" style="margin-top:-12px;padding-top:0;">
+         №5/1 და №43/5 გადაწყვეტილებების შესრულების მიზნით, კომპანიამ განახორციელა
+                            მომხმარებელთა იდენტიფიცირება, ბილინგის ბაზის გადამოწმება, GIS მონაცემების გამოყენება,
+                            მომხმარებლებთან კომუნიკაცია და საჭიროების შემთხვევაში დარიცხვების კორექტირება
+         <div class="inline-accordion">
+<details>
+<summary>
+            GIS მონაცემები
+           </summary>
+<div class="inline-content">
+            მომხმარებელთა გადამოწმების პროცესში გამოიყენა GIS სისტემა
+                                        და ბილინგის ბაზაში არსებული ინფორმაცია. ამასთან, GIS ბაზაში
+                                        არსებული ინფორმაცია სრულყოფილი არ იყო და საჭიროებდა ეტაპობრივ დაზუსტებას
+           </div>
+</details>
+<details>
+<summary>
+            SMS შეტყობინებები
+           </summary>
+<div class="inline-content">
+            მომხმარებლების იდენტიფიცირებისა და მონაცემების დაზუსტების მიზნით მოკლე ტექსტური
+                                        შეტყობინებები გაეგზავნა 8 996 მომხმარებელს
+           </div>
+</details>
+<details>
+<summary>
+            მომხმარებელთა უკუკავშირი
+           </summary>
+<div class="inline-content">
+            8 996 მომხმარებლიდან მონაცემები დაადასტურა 264 მომხმარებელმა, რაც დაახლოებით 2.9%-ს შეადგენს
+           </div>
+</details>
+<div style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);text-align:center;color:white;font-size:.88rem;font-weight:400;margin-bottom:12px;">
+           №5/1-ისა და №43/5 გადაწყვეტილებების ფარგლებში განხორციელებული გადამოწმებისა და კორექტირების შედეგად:
+          </div>
+<div style="margin-top:18px;padding-top:0;display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+<div style="border:1px solid rgba(54,117,175,.25);border-radius:14px;padding:14px;text-align:center;background:rgba(54,117,175,.05);">
+<div style="font-size:1.7rem;font-weight:400;color:#78bef7;">
+             9 380
+            </div>
+<div style="font-size:.82rem;line-height:1.45;color:var(--muted);margin-top:6px;">
+             მომხმარებელს დაუკორეტირდა ტარიფი
+            </div>
+</div>
+<div style="border:1px solid rgba(54,117,175,.25);border-radius:14px;padding:14px;text-align:center;background:rgba(54,117,175,.05);">
+<div style="font-size:1.7rem;font-weight:400;color:#78bef7;">
+             5 032 995 ₾
+            </div>
+<div style="font-size:.82rem;line-height:1.45;color:var(--muted);margin-top:6px;">
+             დაბრუნებული / ჩამოწერილი თანხა
+            </div>
+</div>
+</div>
+<div class="year-breakdown visual-year-block">
+<div class="year-section-title year-title-centered">
+<div>
+<h4>
+              კორექტირებული აბონენტები (აბონირების თარიღის მიხედვით)
+             </h4>
+</div>
+</div>
+<div class="year-visual-grid">
+<div class="year-big-card">
+<div class="year-big-label">
+              1998-2010 წლები
+             </div>
+<div class="year-big-number">
+              4 129
+             </div>
+<div class="year-big-sub">
+              აბონენტი
+             </div>
+</div>
+<div class="year-bars-card">
+<div class="year-bars-title">
+              2011-2025 წლები
+             </div>
+<div class="year-bars">
+<div class="year-bar-row">
+<span>
+                2025
+               </span>
+<div>
+<i style="width:14.3%">
+</i>
+</div>
+<b>
+                116
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2024
+               </span>
+<div>
+<i style="width:20.0%">
+</i>
+</div>
+<b>
+                163
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2023
+               </span>
+<div>
+<i style="width:74.7%">
+</i>
+</div>
+<b>
+                608
+               </b>
+</div>
+<div class="year-bar-row peak">
+<span>
+                2022
+               </span>
+<div>
+<i style="width:100%">
+</i>
+</div>
+<b>
+                814
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2021
+               </span>
+<div>
+<i style="width:99.8%">
+</i>
+</div>
+<b>
+                812
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2020
+               </span>
+<div>
+<i style="width:90.8%">
+</i>
+</div>
+<b>
+                739
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2019
+               </span>
+<div>
+<i style="width:55.5%">
+</i>
+</div>
+<b>
+                452
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2018
+               </span>
+<div>
+<i style="width:56.6%">
+</i>
+</div>
+<b>
+                461
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2017
+               </span>
+<div>
+<i style="width:14.0%">
+</i>
+</div>
+<b>
+                114
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2016
+               </span>
+<div>
+<i style="width:20.5%">
+</i>
+</div>
+<b>
+                167
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2015
+               </span>
+<div>
+<i style="width:6.4%">
+</i>
+</div>
+<b>
+                52
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2014
+               </span>
+<div>
+<i style="width:18.4%">
+</i>
+</div>
+<b>
+                150
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2013
+               </span>
+<div>
+<i style="width:9.3%">
+</i>
+</div>
+<b>
+                76
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2012
+               </span>
+<div>
+<i style="width:12.4%">
+</i>
+</div>
+<b>
+                101
+               </b>
+</div>
+<div class="year-bar-row">
+<span>
+                2011
+               </span>
+<div>
+<i style="width:52.3%">
+</i>
+</div>
+<b>
+                426
+               </b>
+</div>
+</div>
+</div>
+</div>
+<div class="method-box">
+<div class="method-steps">
+<div>
+<b>
+               1
+              </b>
+<span>
+               კომპანიის მიერ წარმოდგენილი 9 380 კორექტირებული აბონენტის სია შედარდა ბილინგის ბაზას
+              </span>
+</div>
+<div>
+<b>
+               2
+              </b>
+<span>
+               თითოეულ აბონენტს მიედგა ბილინგის ბაზაში არსებული აბონირების / გახსნის თარიღი
+              </span>
+</div>
+<div>
+<b>
+               3
+              </b>
+<span>
+               მონაცემები დაჯგუფდა წლების მიხედვით: 1998-2010 გაერთიანდა, 2011-2025 კი წარმოდგენილია ცალ-ცალკე
+              </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="investigation-divider" id="investigation-menu">
+<div class="investigation-divider-card">
+<h3>
+         კომისიის მიერ ჩატარებული მოკვლევა
+        </h3>
+<p>
+         წარმოდგენილი საკითხების მიხედვით, კომისიის აპარატმა შეაფასა ვალდებულებების ფაქტობრივი შესრულება
+        </p>
+<div class="investigation-map">
+<div class="investigation-map-item" data-scroll-target="tariffs-section">
+<b>
+           01
+          </b>
+<em>
+           ტარიფები
+          </em>
+</div>
+<div class="investigation-map-item" data-scroll-target="refund-section">
+<b>
+           02
+          </b>
+<em>
+           თანხების დაბრუნება
+          </em>
+</div>
+
+<div class="investigation-map-item" data-scroll-target="final-assessment-section">
+<b>
+           03
+          </b>
+<em>
+           შეფასება
+          </em>
+</div>
+</div>
+</div>
+</div>
+<div class="topic-panel investigation-topic" id="tariffs-section" style="margin-top:22px;">
+<div class="topic-header">
+<div class="topic-number">
+         1
+        </div>
+<div>
+<h3>
+          ტარიფების გადამოწმება
+         </h3>
+</div>
+</div>
+<div class="topic-body">
+<div class="green-note">
+         №43/5 გადაწყვეტილებით კომპანიას დაევალა ისეთი აბონენტების იდენტიფიცირება, რომელთაც მომსახურების საფასური
+                            არასწორი ტარიფით ერიცხებოდათ და მათთვის ტარიფის გასწორება
+        </div>
+<div class="n1-investigation">
+<div class="n1-case-grid">
+<div class="n1-case wide">
+<div class="n1-case-head">
+<h4>
+             ახალი მიერთებების გადამოწმება
+            </h4>
+</div>
+           კომისიის აპარატმა შეისწავლა
+           <b style="color:#fff;">
+            2025 წლის 31 ოქტომბრის
+           </b>
+           შემდეგ,
+           <b style="color:#fff;">
+            სხდომაზე გასული ვადის გაზრდის გადაწყვეტილებების ფარგლებში დასრულებული მიერთებები.
+           </b>
+           გადამოწმდა, დაფიქსირდა თუ არა აღნიშნულ მიერთებებზე არასწორი ტარიფის
+                                    დარიცხვის ფაქტი, იყო თუ არა ტარიფი დღეის მდგომარეობით გასწორებული
+           <div class="n1-metrics">
+<div class="n1-metric">
+<strong>
+              6 ახალი მიერთება
+             </strong>
+<span>
+              სხდომაზე გასული საკითხები, სადაც კვლავ გამოვლინდა არასწორი ტარიფი
+             </span>
+</div>
+<div class="n1-metric">
+<strong>
+              310 აბონენტი
+             </strong>
+<span>
+              არასწორი ტარიფით - ჯამურად აღნიშნულ 6 ახალ მიერთებაზე
+             </span>
+</div>
+<div class="n1-metric">
+<strong>
+              31.10.2025-ის შემდეგ
+             </strong>
+<span>
+              პერიოდი, როდესაც დარღვევა კვლავ დაფიქსირდა
+             </span>
+</div>
+</div>
+<div class="n1-split-result">
+<div class="n1-split-conclusion">
+<div class="n1-split-label">
+              კომისიის აპარატის დასკვნა
+             </div>
+<div>
+              არასწორი ტარიფის დარიცხვის შემთხვევები კვლავ
+            ფიქსირდება ახალი მიერთებების პროცესში, მათ შორის იმ პერიოდში,
+            როდესაც კომპანიას დარღვევების სრულად აღმოფხვრისთვის განსაზღვრული
+            ვადა უკვე ამოწურული ჰქონდა
+             </div>
+</div>
+<div class="n1-split-assessment">
+<div class="n1-split-label red">
+              დარღვევის შეფასება
+             </div>
+<div class="n1-split-value">
+              დარღვევის
+              <br/>
+              განმეორება
+             </div>
+</div>
+</div>
+</div>
+<div class="n1-case wide">
+<div class="n1-case-head">
+<h4>
+             ტარიფების გადამოწმება
+            </h4>
+</div>
+<div class="n1-process">
+<div class="n1-step">
+<b>
+              08.04.2026
+             </b>
+<span>
+              კომისიის აპარატმა გამოავლინა და კომპანიას ელექტრონულად მიაწოდა აბონენტების სია, რომელთაც სავარაუდოდ არასწორი ტარიფით ერიცხებოდათ მომსახურების საფასური
+             </span>
+</div>
+<div class="n1-step">
+<b>
+              90 აბონენტი
+             </b>
+<span>
+              სარგებლობდა ორივე მომსახურებით, თუმცა ერიცხებოდათ მხოლოდ წყლის მომსახურების საფასური
+             </span>
+</div>
+<div class="n1-step">
+<b>
+              20.04.2026
+             </b>
+<span>
+              კომპანიამ ელექტრონულად წარმოადგინა 90 მომხმარებელზე ტარიფის გასწორების შესახებ ინფორმაცია
+             </span>
+</div>
+<div class="n1-step">
+<b>
+              შედეგი
+             </b>
+<span>
+              დარღვევა გამოვლინდა კომისიის აპარატის მოკვლევის შედეგად და არა კომპანიის მიერ დამოუკიდებლად
+             </span>
+</div>
+</div>
+<div class="n1-split-result">
+<div class="n1-split-conclusion">
+<div class="n1-split-label">
+              კომისიის აპარატის დასკვნა
+             </div>
+<div>
+              90 აბონენტის შემთხვევაში ტარიფის კორექტირება განხორციელდა მხოლოდ კომისიის აპარატის მიერ დარღვევის გამოვლენისა და კომპანიისთვის მიმართვის შემდეგ, რაც ადასტურებს, რომ დარღვევა კომპანიის მიერ სრულად აღმოფხვრილი არ იყო.
+             </div>
+</div>
+<div class="n1-split-assessment">
+<div class="n1-split-label red">
+              დარღვევის შეფასება
+             </div>
+<div class="n1-split-value">
+              დარღვევის
+              <br/>
+              აღმოუფხვრელობა
+             </div>
+</div>
+</div>
+</div>
+<div class="n1-case wide">
+<div class="n1-case-head">
+<h4>
+             აბონენტებზე მომსახურების ტარიფების გასწორების გადამოწმება
+            </h4>
+</div>
+<div class="tariff-check-intro">
+            კომპანიის წერილის მიღების შემდეგ კომისიის აპარატი არ შემოიფარგლა მხოლოდ წარმოდგენილი ინფორმაციით.  მონაცემების სისწორისა და ვალდებულებების ფაქტობრივი შესრულების შესაფასებლად განხორციელდა დამოუკიდებელი გადამოწმება
+           </div>
+<div class="tariff-flow">
+<div class="tariff-flow-step">
+<div class="tariff-flow-no">
+              1
+             </div>
+<div class="tariff-flow-content">
+<h5>
+               ელექტრონულ ჟურნალთან შედარება
+              </h5>
+<p>
+               კომპანიის ბილინგის მონაცემები შედარდა კომისიის ელექტრონულ ჟურნალში ასახულ ქსელზე მიერთების მოთხოვნებს
+              </p>
+</div>
+</div>
+<div class="tariff-flow-step">
+<div class="tariff-flow-no">
+              2
+             </div>
+<div class="tariff-flow-content">
+<h5>
+               751 შეუსაბამო შემთხვევა
+              </h5>
+<p>
+               მოთხოვნილი იყო მხოლოდ სასმელი წყლის მიერთება, თუმცა აბონენტებს ერიცხებოდათ სასმელი წყლისა და წყალარინების მომსახურების საფასური
+              </p>
+</div>
+</div>
+<div class="tariff-flow-step">
+<div class="tariff-flow-no">
+              3
+             </div>
+<div class="tariff-flow-content">
+<h5>
+               კომპანიის განმარტება
+              </h5>
+<p>
+               696 შემთხვევა კომპანიამ სწორ დარიცხვად მიიჩნია, ხოლო 55 შემთხვევა თვითნებურ დაერთებას დაუკავშირა
+              </p>
+</div>
+</div>
+<div class="tariff-flow-step">
+<div class="tariff-flow-no">
+              4
+             </div>
+<div class="tariff-flow-content">
+<h5>
+               50 მომხმარებლის შერჩევითი გადამოწმება
+              </h5>
+<p>
+               696 შემთხვევიდან კომისიის აპარატმა სატელეფონო კომუნიკაციით გადაამოწმა 50 მომხმარებელი
+              </p>
+</div>
+</div>
+<div class="tariff-flow-step">
+<div class="tariff-flow-no">
+              5
+             </div>
+<div class="tariff-flow-content">
+<h5>
+               6 მომხმარებელი ადგილზე გადამოწმდა
+              </h5>
+<p>
+               ადგილზე გადამოწმდა 6 მომხმარებელი და გამოვლინდა
+               <b>
+                4 მომხმარებელი,
+               </b>
+               რომლებიც წყალარინების ქსელზე მიერთებული არ იყვნენ, თუმცა სრული ტარიფი ერიცხებოდათ
+              </p>
+</div>
+</div>
+</div>
+<div class="tariff-result-row">
+<div class="tariff-result-card">
+<strong>
+              751
+             </strong>
+<span>
+              ჟურნალთან შედარებით გამოვლენილი შეუსაბამობა
+             </span>
+</div>
+<div class="tariff-result-card">
+<strong>
+              696
+             </strong>
+<span>
+              კომპანიის მიერ სწორად მიჩნეული დარიცხვა
+             </span>
+</div>
+<div class="tariff-result-card">
+<strong>
+              50
+             </strong>
+<span>
+              შერჩევითად გადამოწმებული მომხმარებელი
+             </span>
+</div>
+<div class="tariff-result-card red">
+<strong>
+              4
+             </strong>
+<span>
+              დადასტურებული დარღვევა
+             </span>
+</div>
+</div>
+<div class="n1-assessment">
+            დადასტურებული 4 შემთხვევა არ მდებარეობდა ერთ კონკრეტულ უბანში, ლოკაციაში ან აგლომერაციაში. მომხმარებლები ერთმანეთისგან გეოგრაფიულად დაშორებულ მისამართებზე იყვნენ განთავსებული, რაც გამორიცხავს საკითხის მხოლოდ ლოკალურ ან ერთჯერად ტექნიკურ ხარვეზად შეფასებას
+           </div>
+<div class="n1-split-result">
+<div class="n1-split-conclusion">
+<div class="n1-split-label">
+              კომისიის აპარატის დასკვნა
+             </div>
+<div>
+              კომპანიის მიერ სწორად მიჩნეული შემთხვევების შერჩევითმა გადამოწმებამ და ადგილზე მოკვლევამ დაადასტურა, რომ მომხმარებელთა ნაწილს წყალარინების მომსახურების საფასური ერიცხებოდა მაშინ, როდესაც ისინი წყალარინების ქსელზე მიერთებული არ იყვნენ.
+             </div>
+</div>
+<div class="n1-split-assessment">
+<div class="n1-split-label red">
+              დარღვევის შეფასება
+             </div>
+<div class="n1-split-value">
+              დარღვევის
+              <br/>
+              აღმოუფხვრელობა
+             </div>
+</div>
+</div>
+</div>
+<div class="n1-case wide complaint-case">
+<div class="n1-case-head">
+<h4>
+             მომხმარებლის საჩივარი კომისიაში (ანა ჭელიძე)
+            </h4>
+</div>
+<div class="complaint-lead">
+<b>
+             კომპანიას არაერთი ოფიციალური დოკუმენტით ჰქონდა ინფორმაცია, რომ ობიექტი წყალარინების ქსელზე მიერთებული არ იყო.
+            </b>
+            მიუხედავად ამისა, მომხმარებელს, რომელიც წყლის აბონენტი 2013 წლიდან იყო, სრულად ერიცხებოდა მომსახურების საფასური.
+            <br/>
+<br/>
+            მომხმარებელი 2024 წლიდან არაერთხელ მიმართავდა კომპანიას წყალარინების ქსელზე მიერთების საკითხის მოსაგვარებლად, თუმცა არასწორი ტარიფის კორექტირება განხორციელდა მხოლოდ
+            <b>
+             2026 წელს
+            </b>
+            - კომისიის ჩარევის, საკითხის საჯარო სხდომის დღის წესრიგში შეტანისა და კომპანიასთან დამატებითი კომუნიკაციის შემდეგ.
+           </div>
+<details class="complaint-details">
+<summary>
+<div>
+<span>
+               საკითხის დეტალური ქრონოლოგია
+              </span>
+<span class="complaint-details-hint">
+               დააჭირეთ ქრონოლოგიის სანახავად
+              </span>
+</div>
+</summary>
+<div class="complaint-details-content">
+<div class="complaint-timeline">
+<div class="complaint-row">
+<div class="complaint-date">
+                09.01.2024
+               </div>
+<div class="complaint-dot">
+</div>
+<div class="complaint-text">
+<b>
+                 პირველი განაცხადი კომპანიაში <br/>(განაცხადი ურთიერთშეთანხმებით ახალი მომხმარებლის მიერთების შესახებ)
+                </b>
+<span>
+                 მომხმარებელმა კომპანიას მიმართა ურთიერთშეთანხმებით წყალარინების სისტემაზე ერთი ახალი მომხმარებლის მიერთების მოთხოვნით (ტექნიკური პირობის გაცემა)
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                24.01.2024
+               </div>
+<div class="complaint-dot">
+</div>
+<div class="complaint-text">
+<b>
+                 კომპანიამ ქსელის არარსებობა დაადასტურა
+                </b>
+<span>
+                 კომპანიის განმარტებით, ობიექტის მიმდებარედ კომპანიის ბალანსზე რიცხული წყალარინების ქსელი არ არსებობს, წყალარინების ტექნიკური პირობის გაცემა ამ ეტაპზე შეუძლებელია
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                02.02.2024
+               </div>
+<div class="complaint-dot red">
+</div>
+<div class="complaint-text">
+<b>
+                 წერილი კომპანიის კომერციული სამსახურის უფროსს
+                </b>
+<span>
+                მომხმარებელმა მოითხოვა/ითხოვა შეხვედრის გამართვა კომერციული სამსახურის უფროსთან, რათა გადაწყვეტილიყო წყალმომარაგების ქსელზე მიერთების საკითხი <br/> <br/>აღნიშნული განაცხადი არ იძებნება კომისიის ელექტრონულ ჟურნალში
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                22.10.2024
+               </div>
+<div class="complaint-dot">
+</div>
+<div class="complaint-text">
+<b>
+                 განმეორებითი მიმართვა <br/>(განაცხადი ახალი მომხმარებლის მიერთების შესახებ)
+                </b>
+<span>
+                 მომხმარებელმა კომპანიას მიმართა წყალარინების სისტემაზე ერთი ახალი მომხმარებლის მიერთების მოთხოვნით
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                05.11.2024
+               </div>
+<div class="complaint-dot">
+</div>
+<div class="complaint-text">
+<b>
+                 კომპანიამ ქსელის არარსებობა დაადასტურა
+                </b>
+<span>
+                 კომპანიამ განაცხადი დაახარვეზა და მომხმარებელს აცნობა, რომ ობიექტის მიმდებარედ, 100-200 მეტრის რადიუსში, წყალარინების ქსელი განვითარებული არ იყო და რეკომენდაცია გაუწია ქსელის ერთობლივად მოწყობას
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                19.06.2025
+               </div>
+<div class="complaint-dot">
+</div>
+<div class="complaint-text">
+<b>
+                 მესამე მიმართვა <br/> (განაცხადი ახალი მომხმარებლის მიერთების შესახებ)
+                </b>
+<span>
+                 მომხმარებელმა კვლავ მიმართა კომპანიას წყალარინების სისტემაზე ერთი ახალი მომხმარებლის მიერთების მოთხოვნით
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                03.07.2025
+               </div>
+<div class="complaint-dot">
+</div>
+<div class="complaint-text">
+<b>
+                 განაცხადის დახარვეზება
+                </b>
+<span>
+                 კომპანიამ განაცხადი დაახარვეზა,  რადგან მას არ ახლდა ახალი მომხმარებლის მიერთების საფასურის გადახდის დამადასტურებელი ქვითარი ამასთანავე, აცნობა, რომ წყალარინების ქსელი განვითარებული არ იყო და მიემართა ტექნიკური პირობის გაცემის მოთხოვნით               
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                21.07.2025
+               </div>
+<div class="complaint-dot">
+</div>
+<div class="complaint-text">
+<b>
+                 მეოთხე მიმართვა <br/> (განაცხადი ტექნიკური პირობის მისაღებად)
+                </b>
+<span>
+                 მომხმარებელმა კიდევ ერთხელ მიმართა კომპანიას წყალარინების სისტემაზე მიერთების ტექნიკური პირობის გაცემის მოთხოვნით
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                04.08.2025
+               </div>
+<div class="complaint-dot">
+</div>
+<div class="complaint-text">
+<b>
+                 ტექნიკური პირობა და სარეკომენდაციო წერილი
+                </b>
+<span>
+                 კომპანიამ გასცა წყალარინების ტექნიკური პირობა და დამატებით სარეკომენდაციო წერილი წყალარინების ქსელის მოსაწყობად
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                16.03.2026
+               </div>
+<div class="complaint-dot red">
+</div>
+<div class="complaint-text">
+<b>
+                 საჩივარი კომისიაში
+                </b>
+<span>
+                 კომისიაში დარეგისტრირდა განცხადება №3551/01. მომხმარებელი მიუთითებდა, რომ ობიექტი არ იყო წყალარინების ქსელზე მიერთებული, თუმცა მას ერიცხებოდა როგორც წყალმომარაგების, ისე წყალარინების მომსახურების საფასური
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                25.03.2026
+               </div>
+<div class="complaint-dot red">
+</div>
+<div class="complaint-text">
+<b>
+                 კომპანიის პასუხი კომისიას
+                </b>
+<span>
+                 კომისიის შუალედურ წერილზე საპასუხოდ, კომპანიამ წარმოადგინა წყალარინების ქსელზე მიერთების ტექნიკური პირობა თუმცა, წერილში არაფერი თქმულა ტარიფის შესახებ და გადამოწმებიტაც გამოვლინდა, რომ მომსახურების საფასური კვლავ სრული ტარიფით ერიცხებოდა
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                20.05.2026
+               </div>
+<div class="complaint-dot red">
+</div>
+<div class="complaint-text">
+<b>
+                 კორექტირება კომისიის სხდომამდე
+                </b>
+<span>
+                 საკითხის საჯარო სხდომის დღის წესრიგში შეტანისა და კომპანიის წარმომადგენლებთან დამატებითი კომუნიკაციის შემდეგ კომპანიამ კომისიას აცნობა, რომ წყალარინების მომსახურების საფასური დააკორექტირა
+                </span>
+</div>
+</div>
+<div class="complaint-row">
+<div class="complaint-date">
+                21.05.2026
+               </div>
+<div class="complaint-dot">
+</div>
+<div class="complaint-text">
+<b>
+                 კომისიის საჯარო სხდომა
+                </b>
+<span>
+                 კომისიამ საჯარო სხდომაზე განიხილა მოქალაქე ანა ჭელიძესა და კომპანიას შორის არსებული დავა
+                </span>
+</div>
+</div>
+</div>
+</div>
+</details>
+<div class="n1-split-result">
+<div class="n1-split-conclusion">
+<div class="n1-split-label">
+              კომისიის აპარატის დასკვნა
+             </div>
+<div>
+              მომხმარებლის შემთხვევა ადასტურებს, რომ არასწორი ტარიფის დარიცხვის პრობლემა ინდივიდუალურ დონეზეც არ იყო დროულად აღმოფხვრილი. მომხმარებელი წყალარინების მომსახურებას არ იღებდა, თუმცა მას სრული ტარიფი ერიცხებოდა და კორექტირება განხორციელდა მხოლოდ კომისიაში საკითხის განხილვის ეტაპზე
+             </div>
+</div>
+<div class="n1-split-assessment">
+<div class="n1-split-label red">
+              დარღვევის შეფასება
+             </div>
+<div class="n1-split-value">
+              დარღვევის
+              <br/>
+              აღმოუფხვრელობა
+             </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="back-to-investigation-footer">
+<button class="back-to-investigation-map" type="button">
+          ↟ მენიუში დაბრუნება
+         </button>
+</div>
+</div>
+</div>
+<div class="topic-panel investigation-topic" id="refund-section" style="margin-top:22px;">
+<div class="topic-header">
+<div class="topic-number">
+         2
+        </div>
+<div>
+<h3>
+          ზედმეტად დარიცხული თანხების დაბრუნება
+         </h3>
+</div>
+</div>
+<div class="topic-body">
+<div class="green-note">
+         №43/5 გადაწყვეტილებით კომპანიას დაევალა არა მხოლოდ ტარიფების გასწორება, 
+                            არამედ არასწორი დარიცხვის შედეგად წარმოშობილი თანხობრივი სხვაობების კორექტირებაც
+        </div>
+<div class="n1-investigation">
+<div class="n1-case-grid">
+<div class="n1-case wide">
+<div class="n1-case-head">
+<h4>
+             ტარიფი შეიცვალა, თანხობრივი სხვაობა - არა
+            </h4>
+</div>
+           კომისიის მიერ გამოვლენილ 90 აბონენტთან კომპანიამ 2026 წლის აპრილ-მაისში მხოლოდ ტარიფი შეცვალა, 
+                                    თუმცა ბრუნვის ისტორიების მიხედვით, წინა პერიოდში ნაკლებად დარიცხული თანხა არ მოუთხოვია
+           <div class="tariff-result-row refund-short-row">
+<div class="tariff-result-card">
+<strong>
+              90
+             </strong>
+<span>
+              აბონენტი, რომელთაც ტარიფი გაუსწორდათ
+             </span>
+</div>
+<div class="tariff-result-card red">
+<strong>
+              0
+             </strong>
+<span>
+              დადასტურებული თანხობრივი კორექტირება
+             </span>
+</div>
+<div class="tariff-result-card red">
+<strong>
+              X ₾
+             </strong>
+<span>
+              მიუღებელი შემოსავალი
+             </span>
+</div>
+</div>
+<div class="n1-split-result">
+<div class="n1-split-conclusion">
+<div class="n1-split-label">
+              კომისიის აპარატის დასკვნა
+             </div>
+<div>
+              განხორციელდა მხოლოდ ტარიფის ტექნიკური ცვლილება, თუმცა კომპანიას არ მოუთხოვია აბონენტებისთვის ნაკლებად გადახდილი მომსახურების საფასურის გასწორება
+             </div>
+</div>
+<div class="n1-split-assessment">
+<div class="n1-split-label red">
+              დარღვევის შეფასება
+             </div>
+<div class="n1-split-value">
+              დარღვევის
+              <br/>
+              აღმოუფხვრელობა
+             </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="back-to-investigation-footer">
+<button class="back-to-investigation-map" type="button">
+          ↟ მენიუში დაბრუნება
+         </button>
+</div>
+</div>
+</div>
+
+<div class="topic-panel conclusion-panel final-assessment-panel investigation-topic" id="final-assessment-section" style="margin-top:22px;">
+<div class="topic-header">
+<div class="topic-number">
+         3
+        </div>
+<div>
+<h3>
+          დარღვევის შეფასება
+         </h3>
+</div>
+</div>
+<div class="conclusion-body">
+<table class="commission-assessment-table">
+<tr>
+<th>
+           №5/1 გადაწყვეტილებით დადგენილი დარღვევები
+          </th>
+<th>
+           №43/5 გადაწყვეტილებით დადგენილი გარემოება
+          </th>
+<th>
+           დარღვევის შეფასება
+          </th>
+</tr>
+<tr>
+<td>
+           ტარიფების არასწორი დარიცხვა
+          </td>
+<td>
+<span class="current-x-mark decision-x">
+            ✕
+           </span>
+<span class="current-x-text">
+            განმეორება
+            <br/>
+            აღმოუფხვრელობა
+           </span>
+</td>
+<td class="red-cell">
+<span class="current-x-mark">
+            ✕
+           </span>
+<span class="current-x-text">
+            განმეორება<br/> აღმოუფხვრელობა
+           </span>
+</td>
+</tr>
+<tr>
+<td>
+           დარიცხული საფასურის გასწორება
+          </td>
+<td>
+<span class="current-x-mark decision-x">
+            ✕
+           </span>
+<span class="current-x-text">
+            აღმოუფხვრელობა
+           </span>
+</td>
+<td class="red-cell">
+<span class="current-x-mark">
+            ✕
+           </span>
+<span class="current-x-text">
+            აღმოუფხვრელობა
+           </span>
+</td>
+</tr>
+<tr>
+
+</tr>
+</table>
+<div class="commission-final-conclusion">
+<div class="commission-final-title">
+          კომისიის აპარატის დასკვნა
+         </div>
+<div>
+          არ დასტურდება №5/1 გადაწყვეტილების მე-5 და მე-6 პუნქტებით დაკისრებული ვალდებულებების შესრულება.
+          <b>
+           კვლავ ფიქსირდება დარღვევის განმეორება და აღმოუფხვრელობა
+          </b>
+          , არსებობს კომპანიისთვის სანქციის დაკისრების საფუძველი
+         </div>
+</div>
+<div class="back-to-investigation-footer">
+<button class="back-to-investigation-map" type="button">
+          ↟ მენიუში დაბრუნება
+         </button>
+</div>
+</div>
+</div>
+<div class="topic-panel investigation-topic current-conclusion-topic open" id="current-conclusion-section" style="margin-top:22px;">
+<div class="topic-header">
+<div>
+<h3>
+          გადაწყვეტილების პროექტი
+         </h3>
+</div>
+</div>
+<div class="topic-body">
+<div class="conclusion-grid">
+<div class="conclusion-left">
+<div class="conclusion-alerts">
+<div class="conclusion-alert">
+            დარღვევები არ აღმოიფხვრა
+           </div>
+<div class="conclusion-alert">
+            დარღვევები განმეორდა
+           </div>
+</div>
+<h4>
+           დამამძიმებელი გარემოებები
+          </h4>
+<ul class="conclusion-list">
+<li>
+            დარღვევები პირდაპირ და უშუალოდ ეხებოდა მომხმარებელთა მნიშვნელოვან ნაწილს
+           </li>
+<li>
+            კომპანიას დარღვევების აღმოსაფხვრელად უკვე ჰქონდა მიცემული დამატებითი ვადები
+           </li>
+<li>
+            არ გამოვლენილა დარღვევების აღმოფხვრის რეალური და ეფექტიანი ძალისხმევა
+           </li>
+<li>
+            ფიქსირდებოდა კომისიისთვის არაზუსტი და არსებითად მცდარი ინფორმაციის მიწოდების შემთხვევები
+           </li>
+<li>
+            კომპანიამ განაგრძო იგივე ხასიათის პრაქტიკა №5/1 გადაწყვეტილების მიღების შემდეგაც
+           </li>
+</ul>
+</div>
+<div class="conclusion-right">
+<div class="fine-box">
+<div class="fine-amount">
+            300 000 ₾
+           </div>
+<div class="fine-label">
+            გაორმაგებული ჯარიმა
+           </div>
+<div class="extra-measures">
+<div>
+             გასარკვევია ვადა უნდა განესაზღვროს თუ არა
+            </div>
+<div>
+             ბილინგის ბაზების ყოველთვიური წარმოდგენა
+            </div>
+<div>
+             პროგრამულ სისტემებზე მუდმივი წვდომის უზრუნველყოფა
+            </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="d43">
+<div class="content-card d43-page">
+<div class="decision-intro">
+<h2>
+        გადაწყვეტილება №43/5
+        <span class="decision-date">
+         (2024 წლის 14 ნოემბერი)
+        </span>
+</h2>
+<p>
+        კომისიამ შეაფასა 2024 წლის 8 თებერვლის №5/1 გადაწყვეტილების შესრულება
+       </p>
+<div class="decision-links">
+<a href="43-5.pdf" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z">
+</path>
+<path d="M14 2v6h6">
+</path>
+</svg>
+         გადაწყვეტილება
+        </a>
+<span class="sep">
+         |
+        </span>
+<a href="43-5-presentation.pdf" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<rect height="12" rx="1" width="18" x="3" y="4">
+</rect>
+<path d="M12 16v4">
+</path>
+<path d="M8 20h8">
+</path>
+<path d="m10 8 5 2-5 2z">
+</path>
+</svg>
+         პრეზენტაცია
+        </a>
+</div>
+</div>
+<div class="topic-panel open company-request-panel">
+<div class="topic-header">
+<div>
+<h3>
+          კომპანიის მიერ წარმოდგენილი შედეგი
+         </h3>
+</div>
+</div>
+<div class="topic-body">
+<div class="green-note">
+        2024 წლის 28 ივნისის №OG24- წერილით, კომპანიამ წარმოადგინა ინფორმაცია, კომისიის №5/1 გადაწყვეტილებით დაკისრებული ვალდებულებების შესრულების ფარგლებში აბონენტების იდენტიფიცირების, არასწორი ტარიფის დადგენისა და თანხობრივი სხვაობების კორექტირების შესახებ
+        </div>
+<div class="d5-box" style="margin-top:-12px;padding-top:0;">
+         კომპანიის განმარტებით, გადამოწმების შედეგად გამოიყო საეჭვო აბონენტების ჯგუფი, დადგინდა არასწორი ტარიფით დარიცხვის შემთხვევები და განისაზღვრა თანხის დაბრუნებას დაქვემდებარებული აბონენტების რაოდენობა.
+         <div class="inline-accordion">
+<details>
+<summary>
+            ტარიფების გადამოწმება
+           </summary>
+<div class="inline-content">
+            კომპანიის ინფორმაციით, 31 207 აბონენტის მიმართ არსებობდა ეჭვი, რომ მათ არასწორად ერიცხებოდათ წყალარინების ტარიფი. კომპანიის განმარტებით, გატარებული ღონისძიებების შედეგად დადგინდა, რომ აღნიშნული აბონენტებიდან 10 946 აბონენტს არასწორად ერიცხებოდა წყალარინების ტარიფი
+           </div>
+</details>
+<details>
+<summary>
+            თანხობრივი კორექტირება
+           </summary>
+<div class="inline-content">
+            კომპანიის ინფორმაციით, 10 946 აბონენტიდან თანხის დაბრუნებას ექვემდებარებოდა 7 992 აბონენტი. თავდაპირველად დასაბრუნებელი თანხის ოდენობად მითითებული იყო 4 004 241 ლარი, ხოლო დამატებითი დაზუსტების შემდეგ საბოლოოდ ჩამოწერილი თანხის ოდენობამ შეადგინა 3 798 576 ლარი
+           </div>
+</details>
+<details>
+<summary>
+            კომპანიის მიერ სწორად მიჩნეული აბონენტები
+           </summary>
+<div class="inline-content">
+            31 207 საეჭვო აბონენტიდან კომპანია 20 261 აბონენტს სწორად დარიცხულად მიიჩნევდა
+           </div>
+</details>
+</div>
+<div style="margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);text-align:center;color:white;font-size:.88rem;font-weight:400;margin-bottom:12px;">
+           კომპანიის მიერ წარმოდგენილი ძირითადი მონაცემები
+          </div>
+<div class="tariff-result-row" style="margin-top:18px;">
+<div class="tariff-result-card">
+<strong>31 207</strong>
+<span>საეჭვო აბონენტი, რომელთა მიმართაც არსებობდა არასწორი ტარიფის ეჭვი</span>
+</div>
+<div class="tariff-result-card">
+<strong>10 946</strong>
+<span>აბონენტი, რომლებსაც კომპანიის განმარტებით არასწორი ტარიფი ერიცხებოდათ</span>
+</div>
+<div class="tariff-result-card">
+<strong>7 992</strong>
+<span>აბონენტი, რომელთა მიმართაც თანხის დაბრუნების საჭიროება დადგინდა</span>
+</div>
+<div class="tariff-result-card red">
+<strong>3 798 576 ₾</strong>
+<span>საბოლოოდ დაზუსტებული ჩამოწერილი თანხის ოდენობა</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="investigation-divider" id="d43-investigation-menu">
+<div class="investigation-divider-card">
+<h3>
+         კომისიის მიერ ჩატარებული მოკვლევა
+        </h3>
+<p>
+         №43/5 გადაწყვეტილების ფარგლებში კომისიის აპარატმა შეაფასა ვალდებულებების ფაქტობრივი შესრულება
+        </p>
+<div class="investigation-map">
+<div class="investigation-map-item" data-scroll-target="d43-tariffs-section">
+<b>
+           01
+          </b>
+<em>
+           ტარიფები
+          </em>
+</div>
+<div class="investigation-map-item" data-scroll-target="d43-refund-section">
+<b>
+           02
+          </b>
+<em>
+           თანხების დაბრუნება
+          </em>
+</div>
+<div class="investigation-map-item" data-scroll-target="d43-procedures-section">
+<b>
+           03
+          </b>
+<em>
+           პროცედურები
+          </em>
+</div>
+<div class="investigation-map-item" data-scroll-target="d43-final-assessment-section">
+<b>
+           04
+          </b>
+<em>
+           შეფასება
+          </em>
+</div>
+</div>
+</div>
+</div>
+<div class="topic-panel investigation-topic d43-investigation-panel" id="d43-tariffs-section" style="margin-top:22px;">
+<div class="topic-header">
+<div class="topic-number">
+         1
+        </div>
+<div>
+<h3>
+          ტარიფების გადამოწმება
+         </h3>
+</div>
+</div>
+<div class="topic-body">
+<div class="green-note">
+        №5/1 გადაწყვეტილებით კომპანიას დაევალა ისეთი აბონენტების იდენტიფიცირება, რომელთაც მომსახურების საფასური არასწორი ტარიფით ერიცხებოდათ და მათთვის ტარიფის გასწორება
+        </div>
+<div class="n1-investigation">
+<div class="n1-case-grid">
+<div class="n1-case wide">
+<div class="n1-case-head">
+<h4>
+             ტარიფების გადამოწმება
+            </h4>
+</div>
+<p>
+            კომპანიის 2024 წლის 28 ივნისის წერილის თანახმად, 31 207 აბონენტიდან <b style="color:#fff;">20 261 აბონენტს</b> სწორად ერიცხებოდა ტარიფი. აღნიშნული აბონენტებიდან  კომისიის აპარატმა შემთხვევითობის პრინციპით შეარჩია<b style="color:#fff;">17 აბონენტი</b> და კომპანიის წარმომადგენლებთან ერთად ადგილზე გადაამოწმა. შედეგად, <b style="color:#fff;">14 შემთხვევაში</b> დადასტურდა, რომ მომხმარებლებს კვლავ არასწორი მომსახურების საფასური ერიცხებოდათ
+           </p>
+<div class="d43-flow-metrics">
+<div class="d43-flow-card">
+<strong>20 261</strong>
+<span>სწორად მიჩნეული აბონენტი</span>
+</div>
+<div aria-hidden="true" class="d43-flow-arrow"></div>
+<div class="d43-flow-card">
+<strong>17</strong>
+<span>ადგილზე გადამოწმდა</span>
+</div>
+<div aria-hidden="true" class="d43-flow-arrow"></div>
+<div class="d43-flow-card problem">
+<strong>14</strong>
+<span>კვლავ არასწორი დარიცხვა</span>
+</div>
+</div>
+<div class="n1-split-result">
+<div class="n1-split-conclusion">
+<div class="n1-split-label">
+              კომისიის აპარატის დასკვნა
+             </div>
+<div>
+              შერჩევითმა ადგილზე გადამოწმებამ დაადასტურა, რომ ტარიფების გასწორების ვალდებულება სრულად შესრულებული არ იყო და არასწორი დარიცხვები დარჩენილ აბონენტებთან კვლავ ფიქსირდებოდა
+             </div>
+</div>
+<div class="n1-split-assessment">
+<div class="n1-split-label red">
+              დარღვევის შეფასება
+             </div>
+<div class="n1-split-value">
+              დარღვევის<br/>განმეორება
+             </div>
+</div>
+</div>
+</div>
+<div class="n1-case wide">
+<div class="n1-case-head">
+<h4>
+             ახალი მიერთებების გადამოწმება
+            </h4>
+</div>
+<p>
+            ელექტრონულ ჟურნალში №5/1 გადაწყვეტილების შემდეგ დასრულებული
+            <b style="color:#fff;">1 706 ქსელზე მიერთების მოთხოვნა</b> შედარდა GWP-ის ბილინგის სისტემაში არსებულ ინფორმაციას.
+            შედარების შედეგად, <b style="color:#fff;">183 ახალ მიერთებაზე</b> დაფიქსირდა არასწორი ტარიფით დარიცხვა
+<div class="d43-flow-metrics">
+<div class="d43-flow-card">
+<strong>1 706</strong>
+<span>ჟურნალში დასრულებული მიერთება</span>
+</div>
+<div aria-hidden="true" class="d43-flow-arrow"></div>
+<div class="d43-flow-card">
+<strong>183</strong>
+<span>არასწორი ტარიფი</span>
+</div>
+<div aria-hidden="true" class="d43-flow-arrow"></div>
+<div class="d43-flow-card problem">
+<strong>11%</strong>
+<span>შემთხვევების წილი</span>
+</div>
+</div>
+<div class="n1-split-result">
+<div class="n1-split-conclusion">
+<div class="n1-split-label">
+              კომისიის აპარატის დასკვნა
+             </div>
+<div>
+              ელექტრონული ჟურნალის და ბილინგის მონაცემების შედარებამ აჩვენა, რომ პრობლემა მხოლოდ ძველ აბონენტებთან არ შემოიფარგლებოდა და ახალი მიერთებების ნაწილშიც კვლავ არსებობდა არასწორი დარიცხვის ან თანხის ჩამოწერის საჭიროება
+             </div>
+</div>
+<div class="n1-split-assessment">
+<div class="n1-split-label red">
+              დარღვევის შეფასება
+             </div>
+<div class="n1-split-value">
+              დარღვევის<br/>აღმოუფხვრელობა
+             </div>
+</div>
+</div>
+</p></div>
+</div>
+</div>
+<div class="back-to-investigation-footer">
+<button class="back-to-investigation-map d43-back-to-menu" type="button">
+          ↟ მენიუში დაბრუნება
+         </button>
+</div>
+</div>
+</div>
+<div class="topic-panel investigation-topic d43-investigation-panel" id="d43-refund-section" style="margin-top:22px;">
+<div class="topic-header">
+<div class="topic-number">
+         2
+        </div>
+<div>
+<h3>
+          ზედმეტად დარიცხული თანხების დაუბრუნებლობა
+         </h3>
+</div>
+</div>
+<div class="topic-body">
+<div class="tariff-check-intro" style="margin:0 0 18px;">
+          №5/1 გადაწყვეტილებით კომპანიას დაევალა არა მხოლოდ ტარიფების გასწორება, არამედ არასწორი დარიცხვის შედეგად წარმოშობილი თანხობრივი სხვაობების კორექტირებაც
+        </div>
+<div class="n1-investigation">
+<div class="n1-case-grid">
+<div class="n1-case wide">
+<div class="n1-case-head">
+<h4>
+             ტარიფის ცვლილების და თანხობრივი კორექტირების შეუსრულებლობა
+            </h4>
+</div>
+<p>
+            კომისიის აპარატმა შეისწავლა 2020 წლიდან რეგისტრირებული 3 000 მიერთების განაცხადი. შედეგად, 867 შემთხვევაში დაფიქსირდა არასწორი ტარიფით დარიცხვა, ხოლო 539 შემთხვევაში არსებობდა თანხობრივი სხვაობის კორექტირების საჭიროება. დამატებით გამოვლინდა 117 აბონენტი, რომელთაც თავდაპირველად სწორი ტარიფი ერიცხებოდათ, თუმცა შემდგომ შეცდომით შეეცვალათ ტარიფი და ჩამოეწერათ 27 792 ₾
+           </p>
+<div aria-label="ზედმეტად დარიცხული თანხების მონიტორინგის შედეგები" class="refund-branch-graph">
+<svg aria-hidden="true" class="refund-branch-lines" preserveaspectratio="none" viewbox="0 0 900 390">
+<defs>
+<marker id="refundArrow" markerheight="9" markerwidth="9" orient="auto" refx="7" refy="4.5">
+<path d="M0,0 L8,4.5 L0,9 Z"></path>
+</marker>
+</defs>
+<path class="refund-line" d="M210 195 H230 V100 H250"></path>
+<path class="refund-line" d="M230 195 V290 H250"></path>
+<path class="refund-line" d="M460 100 H482 V55 H500"></path>
+<path class="refund-line" d="M460 100 H482 V160 H500"></path>
+<path class="refund-line" d="M710 160 H730"></path>
+</svg>
+<div class="refund-node refund-main">
+<strong>3 000</strong>
+<span>2020 წლიდან რეგისტრირებული მიერთების განაცხადი</span>
+</div>
+<div class="refund-node refund-n867">
+<strong>867</strong>
+<span>არასწორი ტარიფით დარიცხვის შემთხვევა <em>(29%)</em></span>
+</div>
+<div class="refund-node refund-n539">
+<strong>539</strong>
+<span>თანხობრივი სხვაობის კორექტირების საჭიროება <em>(18%)</em></span>
+</div>
+<div class="refund-node refund-n142">
+<strong>142</strong>
+<span>აბონენტს ერიცხება სრული ტარიფი</span>
+</div>
+<div class="refund-node refund-n725">
+<strong>725</strong>
+<span>აბონენტს ერიცხება მხოლოდ წყლის ტარიფი</span>
+</div>
+<div class="refund-node refund-n117" style="border-color:rgba(158,63,63,.45);background:rgba(158,63,63,.12);">
+<strong style="color:#fff;">117</strong>
+<span style="color:#fff;">
+              თავდაპირველად სწორი ტარიფი ერიცხებოდათ, თუმცა შემდგომ შეცდომით შეეცვალათ ტარიფი და ჩამოეწერათ
+              <b style="color:#fff; font-weight: 800;">27 792 ₾</b>
+</span>
+</div>
+</div>
+<div class="n1-split-result">
+<div class="n1-split-conclusion">
+<div class="n1-split-label">
+              კომისიის აპარატის დასკვნა
+             </div>
+<div>
+              არასწორი დარიცხვის შედეგად წარმოშობილი თანხობრივი სხვაობების კორექტირების ვალდებულება სრულად და სათანადოდ არ იყო შესრულებული
+             </div>
+</div>
+<div class="n1-split-assessment">
+<div class="n1-split-label red">
+              დარღვევის შეფასება
+             </div>
+<div class="n1-split-value">
+              დარღვევის
+              <br/>
+              აღმოუფხვრელობა
+             </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="back-to-investigation-footer">
+<button class="back-to-investigation-map d43-back-to-menu" type="button">
+          ↟ მენიუში დაბრუნება
+         </button>
+</div>
+</div>
+</div>
+<div class="topic-panel investigation-topic d43-investigation-panel" id="d43-procedures-section" style="margin-top:22px;">
+<div class="topic-header">
+<div class="topic-number">
+         3
+        </div>
+<div>
+<h3>
+          მიერთებასთან დაკავშირებული პროცედურული ხარვეზები
+         </h3>
+</div>
+</div>
+<div class="topic-body">
+<div class="green-note">
+ №5/1 გადაწყვეტილებით კომპანიას დაევალა მიერთების პროცესში გამოვლენილი პროცედურული ხარვეზების აღმოფხვრა
+
+<div class="n1-case-grid" style="margin-top:28px;">
+<div class="n1-case">
+<div class="n1-case-head">
+<h4>კომპენსაციის გადახდის პროცედურული დარღვევები</h4>
+</div>
+<p>
+   მონიტორინგის ფარგლებში გამოვლინდა შემთხვევები, როდესაც მომხმარებლებს კომპენსაციის მისაღებად ხელახლა სთხოვდნენ საბანკო რეკვიზიტების წარმოდგენას, მიუხედავად იმისა, რომ აღნიშნული ინფორმაცია განაცხადთან ერთად უკვე წარმოდგენილი იყო
+  </p>
+<div aria-label="საბანკო რეკვიზიტებისა და კომპენსაციის გადახდის პროცესი" class="procedure-graph">
+<svg aria-hidden="true" class="procedure-connectors" preserveaspectratio="none" viewbox="0 0 900 455">
+<defs>
+<marker id="arrowHeadProc" markerheight="9" markerwidth="9" orient="auto" refx="7" refy="4.5">
+<path d="M0,0 L8,4.5 L0,9 Z">
+</path>
+</marker>
+</defs>
+<path class="connector" d="M450 104 V132 H250 V180">
+</path>
+<path class="connector" d="M450 104 V132 H650 V180">
+</path>
+<path class="connector" d="M228 284 V346">
+</path>
+<path class="connector" d="M650 284 V318 H504 V346">
+</path>
+<path class="connector" d="M650 284 V318 H780 V346">
+</path>
+</svg>
+<div class="procedure-node procedure-main">
+<strong>
+           80
+          </strong>
+<span>
+           მიერთება, სადაც საბანკო რეკვიზიტები უკვე წარმოდგენილი იყო
+          </span>
+</div>
+<div class="procedure-row two">
+<div class="procedure-node">
+<strong>
+            16
+           </strong>
+<span>
+            კვლავ მოითხოვეს საბანკო რეკვიზიტები
+           </span>
+</div>
+<div class="procedure-node">
+<strong>
+            63
+           </strong>
+<span>
+            მომხმარებლებს ეცნობათ კომპენსაციის დაბრუნების შესახებ
+           </span>
+</div>
+</div>
+<div class="procedure-row three">
+<div class="procedure-node">
+<strong>
+            8
+           </strong>
+<span>
+            განემარტა, რომ კომპენსაციას დამატებით 10 სამუშაო დღეში მიიღებდა
+           </span>
+</div>
+<div class="procedure-node">
+<strong>
+            9
+           </strong>
+<span>
+            განემარტა, რომ კომპენსაციას დამატებით 10 სამუშაო დღეში მიიღებდა
+           </span>
+</div>
+<div class="procedure-node procedure-final">
+<strong>
+            23
+           </strong>
+<span>
+            კომპენსაცია გადახდილია ვადის გასვლის შემდეგ
+           </span>
+</div>
+</div>
+</div>
+<div class="n1-split-result">
+<div class="n1-split-conclusion">
+<div class="n1-split-label">კომისიის აპარატის დასკვნა</div>
+<div>
+     საბანკო რეკვიზიტების განმეორებით მოთხოვნა ზრდიდა კომპენსაციის გადახდის ვადას და მიუთითებდა, რომ მიერთების პროცედურების განხორციელებისას მომხმარებლის მიერ უკვე წარმოდგენილი ინფორმაციის სათანადო გამოყენება სრულად უზრუნველყოფილი არ იყო.
+    </div>
+</div>
+<div class="n1-split-assessment">
+<div class="n1-split-label red">დარღვევის შეფასება</div>
+<div class="n1-split-value">დარღვევის<br/>აღმოუფხვრელობა</div>
+</div>
+</div>
+</div>
+<div class="n1-case">
+<div class="n1-case-head">
+<h4>ელექტრონულ ჟურნალში არასწორი ინფორმაციის ასახვა</h4>
+</div>
+<p>
+   გამოვლინდა შემთხვევები, როდესაც ელექტრონულ ჟურნალში მიერთება დასრულებულად იყო მითითებული, თუმცა მომხმარებლის აბონენტად აყვანა და ბილინგის სისტემაში შესაბამისი ინფორმაციის ასახვა მოგვიანებით განხორციელდა<br/><br/>
+</p>
+<div class="verification-result">
+<b>
+            მაგალითი: G309F17025
+           </b>
+<br>
+<br>
+           ელექტრონულ ჟურნალში რეაგირების ფაქტობრივი თარიღი:
+           <b>
+            12 სექტემბერი, 2024
+           </b>
+<br/>
+           აბონენტად აყვანის თარიღი:
+           <b>
+            24 სექტემბერი, 2024
+           </b>
+</br></br></div>
+<div class="n1-split-result">
+<div class="n1-split-conclusion">
+<div class="n1-split-label">კომისიის აპარატის დასკვნა</div>
+<div>
+     ელექტრონულ ჟურნალში ასახული ინფორმაცია სრულად არ შეესაბამებოდა მიერთების ფაქტობრივ მდგომარეობას, რაც ართულებდა მიერთების სრული ტექნოლოგიური ციკლის დასრულების სწორ მონიტორინგს
+    </div>
+</div>
+<div class="n1-split-assessment">
+<div class="n1-split-label red">დარღვევის შეფასება</div>
+<div class="n1-split-value">დარღვევის<br/>აღმოუფხვრელობა</div>
+</div>
+</div>
+</div>
+</div>
+<div class="back-to-investigation-footer">
+<button class="back-to-investigation-map d43-back-to-menu" type="button">↟ მენიუში დაბრუნება</button>
+</div>
+</div>
+</div>
+<div class="topic-panel conclusion-panel final-assessment-panel investigation-topic d43-investigation-panel" id="d43-final-assessment-section" style="margin-top:22px;">
+<div class="topic-header">
+<div class="topic-number">
+         4
+        </div>
+<div>
+<h3>
+          დარღვევის შეფასება
+         </h3>
+</div>
+</div>
+<div class="conclusion-body">
+<table class="commission-assessment-table">
+<tr>
+<th>
+           №5/1 გადაწყვეტილებით დადგენილი დარღვევები
+          </th>
+<th>
+           დარღვევის შეფასება
+          </th>
+</tr>
+<tr>
+<td>
+           ტარიფების არასწორი დარიცხვა
+          </td>
+<td class="red-cell">
+<span class="current-x-mark">
+            ✕
+           </span>
+<span class="current-x-text">
+            განმეორება <br/>აღმოუფხვრელობა
+           </span>
+</td>
+</tr>
+<tr>
+<td>
+           დარიცხული საფასურის გასწორება
+          </td>
+<td class="red-cell">
+<span class="current-x-mark">
+            ✕
+           </span>
+<span class="current-x-text">
+            აღმოუფხვრელობა
+           </span>
+</td>
+</tr>
+<tr>
+<td>
+           მიერთებასთან დაკავშირებული პროცედურული ხარვეზები
+          </td>
+<td class="red-cell">
+<span class="current-x-mark">
+            ✕
+           </span>
+<span class="current-x-text">
+            აღმოუფხვრელობა
+           </span>
+</td>
+</tr>
+</table>
+<div class="commission-final-conclusion">
+<div class="commission-final-title">
+          კომისიის აპარატის დასკვნა
+         </div>
+<div>
+          არ დასტურდება №5/1 გადაწყვეტილების მე-5 და მე-6 პუნქტებით დაკისრებული ვალდებულებების შესრულება.
+          <b>
+           კვლავ ფიქსირდება დარღვევის განმეორება და აღმოუფხვრელობა
+          </b>
+          , არსებობს კომპანიისთვის სანქციის დაკისრების საფუძველი
+         </div>
+</div>
+<div class="back-to-investigation-footer">
+<button class="back-to-investigation-map d43-back-to-menu" type="button">
+          ↟ მენიუში დაბრუნება
+         </button>
+</div>
+</div>
+</div>
+<div class="topic-panel investigation-topic current-conclusion-topic open" id="d43-decision-section" style="margin-top:22px;">
+<div class="topic-header">
+<div>
+<h3>
+          გადაწყვეტილება
+         </h3>
+</div>
+</div>
+<div class="topic-body">
+<div class="conclusion-grid">
+<div class="conclusion-left">
+<div class="conclusion-alerts">
+<div class="conclusion-alert">
+            დარღვევები არ აღმოიფხვრა
+           </div>
+<div class="conclusion-alert">
+            დარღვევები განმეორდა
+           </div>
+</div>
+<h4>
+           დამამძიმებელი გარემოებები
+          </h4>
+<ul class="conclusion-list">
+<li>
+            დარღვევები პირდაპირ და უშუალოდ ეხებოდა მომხმარებელთა მნიშვნელოვან ნაწილს
+           </li>
+<li>
+            კომპანიას დარღვევების აღმოსაფხვრელად უკვე ჰქონდა მიცემული დამატებითი ვადები
+           </li>
+<li>
+            არ გამოვლენილა დარღვევების აღმოფხვრის რეალური და ეფექტიანი ძალისხმევა
+           </li>
+<li>
+            ფიქსირდებოდა კომისიისთვის არაზუსტი და არსებითად მცდარი ინფორმაციის მიწოდების შემთხვევები
+           </li>
+<li>
+            კომპანიამ განაგრძო იგივე ხასიათის პრაქტიკა №5/1 გადაწყვეტილების მიღების შემდეგაც
+           </li>
+</ul>
+</div>
+<div class="conclusion-right">
+<div class="fine-box">
+<div class="fine-amount">
+            150 000 ₾
+           </div>
+<div class="fine-label">
+            გაორმაგებული ჯარიმა
+           </div>
+<div class="extra-measures">
+<div>
+             დამატებითი 6 თვე დარღვევების სრულად აღმოსაფხვრელად
+            </div>
+<div>
+             ბილინგის ბაზების ყოველთვიური წარმოდგენა
+            </div>
+<div>
+             პროგრამულ სისტემებზე მუდმივი წვდომის უზრუნველყოფა
+            </div>
+</div>
+</div>
+</div>
+</div>
+<div class="deadline-note">
+<b>
+          №33/5 გადაწყვეტილება, 7 აგვისტო 2025:
+         </b>
+         №5/1 გადაწყვეტილების სარეზოლუციო ნაწილის მე-5 და მე-6 პუნქტებით გათვალისწინებული დარღვევების სრულად აღმოსაფხვრელად კომპანიას დამატებითი ვადა განესაზღვრა
+         <b>
+          2025 წლის 31 ოქტომბრის ჩათვლით
+         </b>
+</div>
+</div>
+</div>
+</div>
+</div></section>
+<section class="section" id="d5">
+<div class="content-card d5-page">
+<div class="decision-intro">
+<h2>
+        გადაწყვეტილება №5/1
+        <span class="decision-date">
+         (2024 წლის 8 თებერვალი)
+        </span>
+</h2>
+<p>
+        კომისიამ შეაფასა 2023 წლის 3 აგვისტოს №40/2 გადაწყვეტილების შესაბამისად
+                განხორციელებული შემოწმების შედეგები. შემოწმება მოიცავდა კომპანიის საქმიანობას
+                2019 წლიდან 2023 წლის სექტემბრის ჩათვლით
+       </p>
+<div class="decision-links">
+<a href="5-1.pdf" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z">
+</path>
+<path d="M14 2v6h6">
+</path>
+</svg>
+         გადაწყვეტილება
+        </a>
+<span class="sep">
+         |
+        </span>
+<a href="5-1-presentation.pdf" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<rect height="12" rx="1" width="18" x="3" y="4">
+</rect>
+<path d="M12 16v4">
+</path>
+<path d="M8 20h8">
+</path>
+<path d="m10 8 5 2-5 2z">
+</path>
+</svg>
+         პრეზენტაცია
+        </a>
+</div>
+</div>
+<div class="topic-panel open">
+<div class="topic-header">
+<div class="topic-number">
+         1
+        </div>
+<div>
+<h3>
+          ტარიფების არასწორად დარიცხვა
+         </h3>
+<span>
+          სრული ტარიფი გაუწეველი წყალარინების მომსახურებისთვის
+         </span>
+</div>
+</div>
+<div class="topic-body">
+<div class="green-note">
+         კომისიის შეფასებით, კომპანია არ იყო უფლებამოსილი მომხმარებლისთვის დაერიცხა
+                    სრული ტარიფი მაშინ, როდესაც მას არ უწევდა ორივე მომსახურებას - სასმელი წყლის
+                    მიწოდებას და წყალარინებას.
+        </div>
+<p class="small-text">
+         საკითხი წარმოიშვა მომხმარებლის შემთხვევიდან, რომელსაც კომპანიამ უარი უთხრა
+                    წყალარინების ქსელზე მიერთებაზე შესაბამის არეალში ქსელის არარსებობის გამო,
+                    თუმცა ამავე მომხმარებელს მაინც ერიცხებოდა წყალარინების ტარიფი. შემოწმებისას
+                    შერჩევითად შესწავლილი 22 განაცხადიდან გამოვლინდა, რომ მომხმარებლებს ერიცხებოდათ
+                    როგორც სასმელი წყლის, ისე წყალარინების ტარიფი, მაშინ როდესაც ისინი წყალარინების
+                    ქსელზე არ იყვნენ მიერთებულები.
+        </p>
+<div class="d5-summary-grid">
+<div class="d5-mini">
+<strong>
+           22
+          </strong>
+<span>
+           შერჩევითად შემოწმებული განაცხადი
+          </span>
+</div>
+<div class="d5-mini">
+<strong>
+           ≈12 000
+          </strong>
+<span>
+           წინასწარ გამოვლენილი არასწორად დარიცხული აბონენტი
+          </span>
+</div>
+<div class="d5-mini">
+<strong>
+           6 000 000 ₾+
+          </strong>
+<span>
+           კომისიის წინასწარი შეფასებით დასაბრუნებელი თანხა
+          </span>
+</div>
+<div class="d5-mini">
+<strong>
+           31 207
+          </strong>
+<span>
+           კომპანიის მიერ დასახელებული სავარაუდო შემთხვევა
+          </span>
+</div>
+</div>
+<div class="d5-two-col">
+<div class="d5-box">
+<div class="d5-box-title">
+           კომისიის ლოგიკა
+          </div>
+          მომხმარებელი ვალდებულია გადაიხადოს მხოლოდ იმ მომსახურების საფასური,
+                        რომელსაც რეალურად იღებს. თუ წყალარინების მომსახურება არ მიეწოდება,
+                        სრული ტარიფის დარიცხვა არღვევს კანონმდებლობისა და კომისიის აქტების მოთხოვნებს.
+         </div>
+<div class="d5-box">
+<div class="d5-box-title">
+           დაკისრებული ვალდებულება
+          </div>
+          კომპანიას დაევალა ყველა მსგავსი ფაქტის იდენტიფიცირება, 2010 წლის
+                        1 იანვრის შემდგომი პერიოდის არასწორად დარიცხული თანხების კორექტირება
+                        და მომხმარებლების სააბონენტო ბარათებზე დაბრუნება.
+         </div>
+</div>
+</div>
+</div>
+<div class="topic-panel open" style="margin-top:22px;">
+<div class="topic-header">
+<div class="topic-number">
+         2
+        </div>
+<div>
+<h3>
+          მომხმარებლების აღურიცხაობა და მომსახურების საფასურის დაურიცხაობა
+         </h3>
+<span>
+          აბონენტების ბაზა, დარიცხვა და მოხმარების აღრიცხვა
+         </span>
+</div>
+</div>
+<div class="topic-body">
+<div class="green-note">
+         გადაწყვეტილებით დადგინდა, რომ კომპანია სრულყოფილად არ აღრიცხავდა მის
+                    სალიცენზიო არეალში არსებულ მომხმარებლებს და მომხმარებელთა მნიშვნელოვან ნაწილს
+                    საერთოდ ან პრაქტიკულად არ ერიცხებოდა მომსახურების საფასური.
+        </div>
+<div class="flow-stats one-line">
+<div class="flow-item">
+<strong>
+           44 945
+          </strong>
+<span>
+           საყოფაცხოვრებო აბონენტით მეტი ფიქსირდებოდა სს „თელასის“ ბაზაში
+          </span>
+</div>
+<div class="flow-arrow">
+          →
+         </div>
+<div class="flow-item">
+<strong>
+           34 797
+          </strong>
+<span>
+           კომპანიის განმარტებით ადგილზე გადამოწმებული აბონენტი
+          </span>
+</div>
+<div class="flow-arrow">
+          →
+         </div>
+<div class="flow-item">
+<strong>
+           12 057
+          </strong>
+<span>
+           გადამოწმებულიდან დასარეგისტრირებელი საყოფაცხოვრებო აბონენტი
+          </span>
+</div>
+<div class="flow-arrow">
+          →
+         </div>
+<div class="flow-item final">
+<strong>
+           4 000
+          </strong>
+<span>
+           არასაყოფაცხოვრებო მომხმარებელთა სხვაობა მონაცემთა ბაზებს შორის
+          </span>
+</div>
+</div>
+<div class="d5-two-col">
+<div class="d5-box">
+<div class="d5-box-title">
+           საყოფაცხოვრებო აბონენტები
+          </div>
+          სს „თელასისა“ და კომპანიის მონაცემების შედარებით გამოვლინდა 44 945
+                        საყოფაცხოვრებო აბონენტის სხვაობა. კომისიის შეფასებით, ეს მოიცავდა თვითნებურად
+                        დაერთებულ მომხმარებლებს, აბონირებისას გამორჩენილ მომხმარებლებს და კორპუსის
+                        აბონირებებს.
+         </div>
+<div class="d5-box">
+<div class="d5-box-title">
+           არასაყოფაცხოვრებო მომხმარებლები
+          </div>
+          სამუშაო ჯგუფმა გამოავლინა 4 000-ით მეტი არასაყოფაცხოვრებო მომხმარებელი
+                        სს „თელასის“ ბაზაში. შერჩეული 6 მსხვილი მომხმარებლიდან 3-მა დაადასტურა
+                        სასმელი წყლის მუდმივი მოხმარება, თუმცა ისინი კომპანიის მიერ აბონენტად არ იყვნენ აღრიცხული.
+         </div>
+</div>
+<div class="d5-summary-grid">
+<div class="d5-mini">
+<strong>
+           60 996
+          </strong>
+<span>
+           იდენტიფიცირებული მომხმარებელი ნულოვანი/ერთ ლარამდე დარიცხვით
+          </span>
+</div>
+<div class="d5-mini">
+<strong>
+           33 868
+          </strong>
+<span>
+           20 კვტ.სთ-ზე მეტ ელექტროენერგიას მოიხმარდა ყოველთვიურად
+          </span>
+</div>
+<div class="d5-mini">
+<strong>
+           46 824
+          </strong>
+<span>
+           საერთოდ არ ერიცხებოდა მომსახურების საფასური
+          </span>
+</div>
+<div class="d5-mini">
+<strong>
+           14 172
+          </strong>
+<span>
+           ერიცხებოდა 1 ლარზე ნაკლები საფასური
+          </span>
+</div>
+</div>
+</div>
+</div>
+<div class="topic-panel open" style="margin-top:22px;">
+<div class="topic-header">
+<div class="topic-number">
+         3
+        </div>
+<div>
+<h3>
+          კომპენსაციები და მიერთებასთან დაკავშირებული პროცედურული ხარვეზები
+         </h3>
+<span>
+          ვადაგადაცილებული მიერთებები, საბანკო რეკვიზიტები და ბილინგის ხარვეზები
+         </span>
+</div>
+</div>
+<div class="topic-body">
+<div class="green-note">
+         გადაწყვეტილებით გამოვლინდა როგორც ვადაგადაცილებული მიერთებებისათვის
+                    კომპენსაციების გადაუხდელობა, ისე მიერთების პროცესში მომხმარებლის მონაცემების
+                    არასათანადო გადამოწმება და ბილინგის ბაზაში არასწორი ასახვა.
+        </div>
+<div class="flow-stats">
+<div class="flow-item">
+<strong>
+           649
+          </strong>
+<span>
+           ვადაგადაცილებული მიერთება
+          </span>
+</div>
+<div class="flow-arrow">
+          →
+         </div>
+<div class="flow-item">
+<strong>
+           1 074 350 ₾
+          </strong>
+<span>
+           დასარიცხი კომპენსაცია
+          </span>
+</div>
+<div class="flow-arrow">
+          →
+         </div>
+<div class="flow-item">
+<strong>
+           695
+          </strong>
+<span>
+           განაცხადი, სადაც ერთ მომხმარებელს სხვადასხვა აბონენტის ნომერი მიენიჭა
+          </span>
+</div>
+</div>
+<div class="d5-two-col">
+<div class="d5-box">
+<div class="d5-box-title">
+           კომპენსაციის გადახდა
+          </div>
+          კომისიამ დაადგინა, რომ 649 ვადაგადაცილებული მიერთებისთვის კომპანიას
+                        უნდა დაერიცხა ჯამურად 1 074 350 ლარის კომპენსაცია. შერჩევითი გადამოწმებით
+                        გამოვლინდა მომხმარებლები, რომლებსაც კომპენსაცია სააბონენტო ბარათზე არ დაბრუნებიათ.
+         </div>
+<div class="d5-box">
+<div class="d5-box-title">
+           ხელოვნურად გაზრდილი ვადები
+          </div>
+          კომპანია მომხმარებლებს დამატებით სთხოვდა საბანკო ანგარიშის ნომრების წარდგენას,
+                        მიუხედავად იმისა, რომ წინასწარ გადახდილი მიერთების საფასურის შემთხვევაში
+                        კომპენსაცია განაცხადში მითითებულ ანგარიშზე უნდა დარიცხულიყო.
+         </div>
+</div>
+<div class="d5-box" style="margin-top:18px;">
+<div class="d5-box-title">
+          ბილინგის ბაზის ინვენტარიზაციის საჭიროება
+         </div>
+         კომპანიამ წყალარინებისა და სასმელი წყლის ქსელზე მიერთებისას ერთსა და იმავე
+                    მომხმარებლებს სხვადასხვა აბონენტის ნომრები მიანიჭა. კომისიამ ეს შეაფასა, როგორც
+                    ბილინგის ბაზის არასწორობის მაჩვენებელი და კომპანიას დაევალა ბილინგის ბაზების
+                    ინვენტარიზაციის სამოქმედო გეგმის წარმოდგენა.
+        </div>
+</div>
+</div>
+<div class="topic-panel open" style="margin-top:22px;">
+<div class="topic-header">
+<div class="topic-number">
+         4
+        </div>
+<div>
+<h3>
+          სისტემური და ტექნიკური ხარვეზები
+         </h3>
+<span>
+          GIS რუკები, აღრიცხვის კვანძები, წამკითხველები და ქვითრები
+         </span>
+</div>
+</div>
+<div class="topic-body">
+<div class="green-note">
+         გადაწყვეტილებაში აღწერილი დარღვევები არ შემოიფარგლა მხოლოდ დარიცხვითა
+                    და კომპენსაციებით. კომისიამ ასევე გამოავლინა ტექნიკური და მონაცემთა ხარისხის
+                    სისტემური ხარვეზები.
+        </div>
+<div class="d5-obligation-grid">
+<div class="d5-obligation">
+<b>
+           GIS რუკები
+          </b>
+<br/>
+          კომპანია ხშირ შემთხვევაში არ იყენებდა GIS რუკებს და არ ანახლებდა ქსელის
+                        ელემენტების შესახებ ინფორმაციას.
+         </div>
+<div class="d5-obligation">
+<b>
+           აღრიცხვის კვანძები
+          </b>
+<br/>
+          მრავალბინიან საცხოვრებელ სახლებში მოწყობილი აღრიცხვის კვანძები იყო
+                        ფუნქციურად გამოუყენებელი ან არ იყო ასახული კომპანიის ბაზაში.
+         </div>
+<div class="d5-obligation">
+<b>
+           წამკითხველების ბაზა
+          </b>
+<br/>
+          ბილინგის სისტემაში რეგისტრირებული იყო 166 წამკითხველი, თუმცა 10 მათგანი
+                        უკვე გათავისუფლებული იყო კომპანიიდან.
+         </div>
+<div class="d5-obligation">
+<b>
+           არასწორი ქვითრები / შეწყვეტის მოთხოვნები
+          </b>
+<br/>
+          კომპანიის მიერ სს „თელასისთვის“ მიწოდებული არასწორი ინფორმაციის საფუძველზე
+                        896-მდე აბონენტზე არასწორად იქნა მოთხოვნილი ელექტრომომარაგების შეწყვეტა.
+         </div>
+</div>
+</div>
+</div>
+<div class="topic-panel conclusion-panel open" style="margin-top:22px;">
+<div class="conclusion-header">
+        გადაწყვეტილება
+       </div>
+<div class="conclusion-body">
+<div class="d5-fine">
+<div class="d5-fine-card">
+<strong>
+           75 000 ₾
+          </strong>
+<span>
+           დაკისრებული ჯარიმა
+          </span>
+</div>
+<div class="d5-box">
+<div class="d5-box-title">
+           დარღვევის შეფასება
+          </div>
+          კომისიამ დაადგინა, რომ კომპანიის მხრიდან ადგილი ჰქონდა კანონის,
+                        კომისიის ნორმატიული აქტების, სალიცენზიო პირობებისა და კომისიის
+                        გადაწყვეტილებით გათვალისწინებული მოთხოვნების არაერთ მნიშვნელოვან დარღვევას.
+                        დარღვევების ნაწილი იყო მძიმე და განგრძობადი, მათ შორის მომხმარებლებისთვის
+                        გაუწეველი მომსახურების საფასურის ხანგრძლივი პერიოდის განმავლობაში დარიცხვა.
+         </div>
+</div>
+<div class="d5-obligation-grid">
+<div class="d5-obligation">
+<b class="d5-red">
+           2024 წლის 30 ივნისამდე
+          </b>
+<br/>
+          კომპანიას დაევალა არასწორი სრული ტარიფით დარიცხული აბონენტების სრულად
+                        იდენტიფიცირება.
+         </div>
+<div class="d5-obligation">
+<b class="d5-red">
+           2010 წლის 1 იანვრიდან
+          </b>
+<br/>
+          უნდა განხორციელდეს არასწორად დარიცხული წყალარინების საფასურის კორექტირება
+                        და მომხმარებლების სააბონენტო ბარათებზე დაბრუნება.
+         </div>
+<div class="d5-obligation">
+<b class="d5-red">
+           SMS შეტყობინება
+          </b>
+<br/>
+          თანხების დაბრუნებისთანავე მომხმარებლებს უნდა გაეგზავნოთ მოკლე ტექსტური
+                        შეტყობინება თანხის ოდენობისა და საფუძვლის მითითებით.
+         </div>
+<div class="d5-obligation">
+<b class="d5-red">
+           გაორმაგებული ჯარიმის რისკი
+          </b>
+<br/>
+          კომპანიას განემარტა, რომ გადაწყვეტილებაში აღწერილი რომელიმე დარღვევის
+                        1 წლის განმავლობაში განმეორებით ჩადენის შემთხვევაში, კომისია უფლებამოსილია
+                        დააკისროს გაორმაგებული ჯარიმა.
+         </div>
+</div>
+<div class="deadline-note">
+         გადაწყვეტილება მიექცა
+         <b>
+          დაუყოვნებლივ აღსასრულებლად
+         </b>
+         , ხოლო შესრულებაზე
+                    კონტროლი დაევალა კომისიის აპარატის მომსახურების კომერციული ხარისხის კონტროლის დეპარტამენტს.
+        </div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<script>
+   document.addEventListener('DOMContentLoaded',function(){var buttons=document.querySelectorAll('.menu button'),sections=document.querySelectorAll('.section');buttons.forEach(function(button){button.addEventListener('click',function(){var targetId=button.dataset.target;buttons.forEach(function(btn){btn.classList.remove('active');});button.classList.add('active');sections.forEach(function(section){section.classList.toggle('active',section.id===targetId);});});});function toggleSimplePanel(panel){if(panel){panel.classList.toggle('open');}}document.querySelectorAll('.topic-panel .topic-header').forEach(function(header){var panel=header.parentElement;if(!panel || panel.dataset.optimizedBound==='1')return;panel.dataset.optimizedBound='1';if(isManagedInvestigationPanel(panel.id))return;header.addEventListener('click',function(){toggleSimplePanel(panel);});});document.querySelectorAll('.conclusion-panel .conclusion-header').forEach(function(header){var panel=header.parentElement;if(!panel || panel.dataset.optimizedBound==='1')return;panel.dataset.optimizedBound='1';if(isManagedInvestigationPanel(panel.id))return;header.addEventListener('click',function(){toggleSimplePanel(panel);});});function isManagedInvestigationPanel(id){return['tariffs-section','refund-section','procedures-section','final-assessment-section','d43-tariffs-section','d43-refund-section','d43-procedures-section','d43-final-assessment-section'].indexOf(id)>-1;}function setupInvestigation(root,panelIds,menuId,backSelector){if(!root)return;var panels=panelIds.map(function(id){return document.getElementById(id);}).filter(Boolean);var menu=document.getElementById(menuId);function items(){return Array.prototype.slice.call(root.querySelectorAll('.investigation-map-item[data-scroll-target]')).filter(function(item){return panelIds.indexOf(item.getAttribute('data-scroll-target'))>-1;});}function closeAll(){panels.forEach(function(panel){panel.classList.remove('open');});items().forEach(function(item){item.classList.remove('active');});}function activate(panel){items().forEach(function(item){item.classList.toggle('active',item.getAttribute('data-scroll-target')===panel.id);});}function toggle(panel,scrollBlock){if(!panel)return;var wasOpen=panel.classList.contains('open');closeAll();if(!wasOpen){panel.classList.add('open');activate(panel);if(scrollBlock){setTimeout(function(){panel.scrollIntoView({behavior:'smooth',block:scrollBlock});},60);}}else if(menu){menu.scrollIntoView({behavior:'smooth',block:'start'});}}panels.forEach(function(panel){var header=panel.querySelector('.topic-header,.conclusion-header');if(header){header.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();toggle(panel,'nearest');});}});items().forEach(function(item){item.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();toggle(document.getElementById(item.getAttribute('data-scroll-target')),'start');});});root.querySelectorAll(backSelector).forEach(function(btn){btn.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();closeAll();if(menu){menu.scrollIntoView({behavior:'smooth',block:'start'});}});});closeAll();}setupInvestigation(document.getElementById('current'),['tariffs-section','refund-section','procedures-section','final-assessment-section'],'investigation-menu','.back-to-investigation-map');setupInvestigation(document.getElementById('d43'),['d43-tariffs-section','d43-refund-section','d43-procedures-section','d43-final-assessment-section'],'d43-investigation-menu','.d43-back-to-menu');});
+  </script>
+</body>
+</html>

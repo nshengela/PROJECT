@@ -88,252 +88,7 @@
   line-height:1 !important;
 }
 
-.investigation-text{text-align:justify;line-height:1.85;font-size:.92rem;color:#fff;margin:14px 0}.investigation-text strong{color:#fff;font-weight:700;}
-.findings-clean-grid{
-  display:block !important;
-}
-.finding-clean-card{
-  padding:18px 20px !important;
-  margin-top:18px !important;
-}
-.finding-clean-text{
-  color:#dce6f3 !important;
-  font-size:.86rem !important;
-  line-height:1.72 !important;
-}
-.finding-clean-text p{
-  margin:0 0 10px !important;
-  color:#dce6f3 !important;
-  text-align:left !important;
-}
-.finding-clean-text strong{
-  color:#ffffff !important;
-  font-weight:400 !important;
-}
-.finding-clean-list{
-  list-style:none !important;
-  margin:10px 0 0 !important;
-  padding:0 !important;
-  display:flex !important;
-  flex-direction:column !important;
-  gap:8px !important;
-}
-.finding-clean-list li{
-  position:relative !important;
-  padding-left:18px !important;
-  color:#aeb9c8 !important;
-  font-size:.84rem !important;
-  line-height:1.6 !important;
-}
-.finding-clean-list li::before{
-  content:"•" !important;
-  position:absolute !important;
-  left:0 !important;
-  top:0 !important;
-  color:var(--solid-red) !important;
-  font-size:1rem !important;
-  line-height:1.45 !important;
-}
-.finding-clean-card .tariff-result-row{
-  margin-top:15px !important;
-}
-
-
-/* Center only the three tariff summary cards (22 / ≈12 000 / 31 207) */
-.tariff-result-row.tariff-three-centered{
-  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
-  max-width:860px !important;
-  margin-left:auto !important;
-  margin-right:auto !important;
-  justify-content:center !important;
-}
-.tariff-result-row.tariff-three-centered .tariff-result-card{
-  display:flex !important;
-  flex-direction:column !important;
-  justify-content:center !important;
-  align-items:center !important;
-  text-align:center !important;
-  min-height:118px !important;
-}
-.tariff-result-row.tariff-three-centered .tariff-result-card strong,
-.tariff-result-row.tariff-three-centered .tariff-result-card span{
-  width:100% !important;
-  text-align:center !important;
-  margin-left:auto !important;
-  margin-right:auto !important;
-}
-@media(max-width:900px){
-  .tariff-result-row.tariff-three-centered{grid-template-columns:1fr !important;max-width:100% !important;}
-}
-
-/* FINAL FIX: center the short statistic cards (649 / 1 074 350 ₾ / 896) */
-.refund-short-row{
-  display:flex !important;
-  flex-wrap:wrap !important;
-  justify-content:center !important;
-  align-items:stretch !important;
-  gap:12px !important;
-  width:100% !important;
-  margin:18px auto !important;
-}
-
-.refund-short-row .tariff-result-card{
-  flex:0 0 260px !important;
-  width:260px !important;
-  min-height:112px !important;
-  display:flex !important;
-  flex-direction:column !important;
-  justify-content:center !important;
-  align-items:center !important;
-  text-align:center !important;
-  padding:16px 14px !important;
-}
-
-.refund-short-row .tariff-result-card strong{
-  display:block !important;
-  width:100% !important;
-  text-align:center !important;
-  font-size:1.42rem !important;
-  line-height:1.1 !important;
-  margin:0 0 8px !important;
-}
-
-.refund-short-row .tariff-result-card span{
-  display:block !important;
-  width:100% !important;
-  text-align:center !important;
-  line-height:1.38 !important;
-}
-
-@media(max-width:650px){
-  .refund-short-row .tariff-result-card{
-    flex:1 1 100% !important;
-    width:100% !important;
-  }
-}
-
-
-/* Cleaner layout for the single 896 card */
-.refund-short-row .tariff-result-card.cut-card{
-  flex:0 0 340px !important;
-  width:340px !important;
-  min-height:104px !important;
-}
-.refund-short-row .tariff-result-card.cut-card span{
-  white-space:nowrap !important;
-  font-size:.80rem !important;
-}
-@media(max-width:650px){
-  .refund-short-row .tariff-result-card.cut-card{
-    flex:1 1 100% !important;
-    width:100% !important;
-  }
-  .refund-short-row .tariff-result-card.cut-card span{
-    white-space:normal !important;
-  }
-}
-
-
-
-/* Schedule table inside 03 page decision block */
-.decision-schedule-wrap{
-  margin-top:22px;
-  padding-top:18px;
-  border-top:1px solid rgba(255,255,255,.08);
-}
-.decision-schedule-title{
-  color:#ffffff !important;
-  font-size:1rem !important;
-  font-weight:600 !important;
-  margin:0 0 14px !important;
-  padding:0 0 10px !important;
-  border-bottom:1px solid rgba(255,255,255,.10) !important;
-  display:block !important;
-}
-.decision-schedule-title::before{
-  content:none !important;
-  display:none !important;
-}
-.decision-schedule-scroll{
-  width:100%;
-  overflow-x:auto;
-}
-.decision-schedule-table{
-  width:100%;
-  border-collapse:separate;
-  border-spacing:0;
-  overflow:hidden;
-  border-radius:14px;
-  border:1px solid rgba(54,117,175,.25);
-}
-.decision-schedule-table th,
-.decision-schedule-table td{
-  border-right:1px solid rgba(54,117,175,.20);
-  border-bottom:1px solid rgba(54,117,175,.20);
-  padding:10px 11px;
-  vertical-align:top;
-  font-size:.76rem;
-  line-height:1.48;
-}
-.decision-schedule-table th{
-  background:#1c2333;
-  color:#ffffff;
-  font-weight:400;
-  text-align:center;
-}
-.decision-schedule-table td{
-  color:var(--muted);
-  background:rgba(54,117,175,.035);
-}
-.decision-schedule-table th:last-child,
-.decision-schedule-table td:last-child{border-right:none;}
-.decision-schedule-table tr:last-child td{border-bottom:none;}
-.decision-schedule-table .schedule-no,
-.decision-schedule-table .schedule-date{
-  text-align:center;
-  white-space:nowrap;
-  color:#ffffff;
-}
-.decision-schedule-table .schedule-duty{
-  text-align:center;
-  color:#dce6f3;
-}
-@media(max-width:900px){
-  .decision-schedule-table{min-width:860px;}
-}
-
-.decision-schedule-table{
- border:1px solid rgba(158,63,63,.45)!important;
-}
-.decision-schedule-table th{
- background:rgba(158,63,63,.22)!important;
- border-color:rgba(158,63,63,.45)!important;
-}
-.decision-schedule-table td{
- border-color:rgba(158,63,63,.35)!important;
-}
-.decision-schedule-table tr{
- border-color:rgba(158,63,63,.35)!important;
-}
-
 </style>
-
-<style>
-/* Make schedule text identical to timeline text */
-.decision-schedule-table td{
-    color:#ffffff !important;
-    font-size:.86rem !important;
-    font-weight:400 !important;
-    line-height:1.6 !important;
-    padding:12px 14px !important;
-}
-.decision-schedule-table th{
-    color:#ffffff !important;
-    font-size:.82rem !important;
-    font-weight:500 !important;
-}
-</style>
-
 </head>
 <body>
 <header class="header">
@@ -779,7 +534,7 @@
 </div>
 <div class="n1-metric">
 <strong>
-              310 აბონენტი
+              309 აბონენტი
              </strong>
 <span>
               არასწორი ტარიფით - ჯამურად აღნიშნულ 6 ახალ მიერთებაზე
@@ -794,6 +549,7 @@
              </span>
 </div>
 </div>
+<div class="n1-note" style="font-size:.76rem;"><b>შენიშვნა:</b> 1 აგვისტოს მდგომარეობით, აღნიშნული 309 აბონენტიდან 307 აბონენტს ერიცხება კუთვნილზე ნაკლები ტარიფი, ხოლო 2 აბონენტს - კუთვნილზე მეტი ტარიფი</div>
 <div class="n1-split-result">
 <div class="n1-split-conclusion">
 <div class="n1-split-label">
@@ -812,9 +568,9 @@
              </div>
 <div class="n1-split-value">
               დარღვევის
-              <br/>
+              <br>
               განმეორება
-             </div>
+             </br></div>
 </div>
 </div>
 </div>
@@ -873,9 +629,9 @@
              </div>
 <div class="n1-split-value">
               დარღვევის
-              <br/>
+              <br>
               აღმოუფხვრელობა
-             </div>
+             </br></div>
 </div>
 </div>
 </div>
@@ -1011,9 +767,9 @@
              </div>
 <div class="n1-split-value">
               დარღვევის
-              <br/>
+              <br>
               აღმოუფხვრელობა
-             </div>
+             </br></div>
 </div>
 </div>
 </div>
@@ -1028,14 +784,14 @@
              კომპანიას არაერთი ოფიციალური დოკუმენტით ჰქონდა ინფორმაცია, რომ ობიექტი წყალარინების ქსელზე მიერთებული არ იყო
             </b>
             მიუხედავად ამისა, მომხმარებელს, რომელიც წყლის აბონენტი 2013 წლიდან იყო, სრულად ერიცხებოდა მომსახურების საფასური
-            <br/>
-<br/>
+            <br>
+<br>
             მომხმარებელი 2024 წლიდან არაერთხელ მიმართავდა კომპანიას წყალარინების ქსელზე მიერთების საკითხის მოსაგვარებლად, თუმცა არასწორი ტარიფის კორექტირება განხორციელდა მხოლოდ
             <b>
              2026 წელს
             </b>
             - კომისიის ჩარევის, საკითხის საჯარო სხდომის დღის წესრიგში შეტანისა და კომპანიასთან დამატებითი კომუნიკაციის შემდეგ
-           </div>
+           </br></br></div>
 <details class="complaint-details">
 <summary>
 <div>
@@ -1990,12 +1746,12 @@
            <b>
             12 სექტემბერი, 2024
            </b>
-<br/>
+<br>
            აბონენტად აყვანის თარიღი:
            <b>
             24 სექტემბერი, 2024
            </b>
-</div>
+</br></div>
 <div class="n1-split-result">
 <div class="n1-split-conclusion">
 <div class="n1-split-label">კომისიის აპარატის დასკვნა</div>
@@ -2015,6 +1771,8 @@
 </div>
 </div>
 </div>
+
+
 </div><div class="topic-panel conclusion-panel final-assessment-panel investigation-topic d43-investigation-panel" id="d43-final-assessment-section" style="margin-top:22px;">
 <div class="topic-header">
 <div class="topic-number">
@@ -2202,7 +1960,7 @@
        </div>
 <div class="d5-box" style="margin-top:-12px;padding-top:0;">
 <div class="inline-accordion">
-<details open="">
+<details open>
 <summary>შემოწმების ფარგლებში შეფასდა:</summary>
 <div class="inline-content">
 <ul class="d5-list" style="margin-top:10px;">
@@ -2256,11 +2014,11 @@
 <li><b>22 განაცხადის შერჩევითი შესწავლა.</b> აღნიშნული შემთხვევის შემდეგ კომისიამ შერჩევითად შეისწავლა 22 განაცხადი და გადაამოწმა, ხომ არ ერიცხებოდათ სხვა მომხმარებლებსაც სრული ტარიფი მაშინ, როდესაც ისინი წყალარინების ქსელზე ფაქტობრივად არ იყვნენ მიერთებულები</li>
 <li><b>წინასწარი მასშტაბი.</b> შერჩევითმა შესწავლამ აჩვენა, რომ პრობლემა არ იყო ერთეული შემთხვევა. სამუშაო ჯგუფის წინასწარი შეფასებით, არასწორი ტარიფით დარიცხული აბონენტების რაოდენობა დაახლოებით 12 000-ს აღწევდა</li>
 </ul>
-<div class="tariff-result-row tariff-three-centered">
+</div>
+<div class="tariff-result-row">
 <div class="tariff-result-card"><strong>22</strong><span>შერჩევითად შესწავლილი განაცხადი</span></div>
 <div class="tariff-result-card"><strong>≈12 000</strong><span>წინასწარ გამოვლენილი არასწორი ტარიფის შემთხვევა</span></div>
 <div class="tariff-result-card"><strong>31 207</strong><span>კომპანიის მიერ დამატებით შესასწავლად დასახელებული შემთხვევა</span></div>
-</div>
 </div>
 <div class="d5-red-bullet-block">
 <div class="d5-section-title-red">კომპანიის მიერ წარმოდგენილი გადამოწმების შედეგები</div>
@@ -2269,12 +2027,12 @@
 <li><b>10 946 დადასტურებული შემთხვევა.</b> კომპანიის განმარტებით, გატარებული ღონისძიებების შედეგად დადგინდა, რომ 31 207 შემთხვევიდან 10 946 აბონენტს წყალარინების მომსახურების საფასური არასწორად ერიცხებოდა</li>
 <li><b>7 992 აბონენტი თანხობრივი კორექტირებისთვის.</b> 10 946 დადასტურებული შემთხვევიდან თანხის დაბრუნებას/კორექტირებას ექვემდებარებოდა 7 992 აბონენტი</li>
 </ul>
+</div>
 <div class="tariff-result-row">
 <div class="tariff-result-card"><strong>31 207</strong><span>კომპანიის მიერ დასახელებული სავარაუდო შემთხვევა</span></div>
 <div class="tariff-result-card"><strong>10 946</strong><span>დადასტურებული არასწორი ტარიფის შემთხვევა</span></div>
 <div class="tariff-result-card red"><strong>7 992</strong><span>აბონენტი, რომლის მიმართ თანხის დაბრუნება/კორექტირება იყო საჭირო</span></div>
 <div class="tariff-result-card"><strong>2010-დან</strong><span>პერიოდი, საიდანაც უნდა მომხდარიყო არასწორი დარიცხვების კორექტირება</span></div>
-</div>
 </div>
 <div class="n1-split-result">
 <div class="n1-split-conclusion">გაუწეველი წყალარინების მომსახურებისთვის საფასურის დარიცხვა შეფასდა სისტემურ დარღვევად</div>
@@ -2288,7 +2046,7 @@
 <div class="green-note">კომისიამ დადგინდა, რომ კომპანიის ბილინგის ბაზა სრულად არ ასახავდა მის სალიცენზიო არეალში არსებულ მომხმარებლებს და მომსახურების საფასურის დარიცხვა ცალკეულ შემთხვევებში არ შეესაბამებოდა რეალობას</div>
 <div class="n1-case">
 <div class="n1-case-head"><h4>მონაცემთა შედარება და საკითხის მასშტაბი</h4></div>
-<ul class="d5-red-bullets">
+<ul class="d5-list">
 <li><b>სამუშაო ჯგუფმა ერთმანეთს შეადარა</b> კომპანიისა და სს „თელასის“ საყოფაცხოვრებო მომხმარებლების მონაცემები</li>
 <li><b>სს „თელასის“ ბაზაში დაფიქსირდა 44 945-ით მეტი მომხმარებელი</b>, რაც მიუთითებდა, რომ კომპანიის ბაზაში შესაძლოა სრულად არ იყო აღრიცხული მომსახურების ფაქტობრივი მიმღები პირები</li>
 <li><b>კომპანიის საპასუხო პოზიციის მიხედვით</b>, აღნიშნული 44 945 მომხმარებლიდან ადგილზე გადამოწმდა 34 797 მომხმარებელი, რაც შეადგენს დაახლოებით 77%-ს, რომელთაგან 12 057 მომხმარებელი საჭიროებდა რეგისტრაციას</li>
@@ -2302,7 +2060,7 @@
 </div>
 <div class="n1-case">
 <div class="n1-case-head"><h4>არასაყოფაცხოვრებო მომხმარებლების გადამოწმება</h4></div>
-<ul class="d5-red-bullets">
+<ul class="d5-list">
 <li><b>სს „თელასის“ ბაზაში გამოვლინდა დაახლოებით 4 000-ით მეტი არასაყოფაცხოვრებო მომხმარებელი</b>, რაც ქმნიდა გონივრულ ეჭვს, რომ კომპანიის ბაზაში ასეთი მომხმარებლების ნაწილი არ იყო აღრიცხული</li>
 <li><b>შერჩეული 6 მსხვილი მომხმარებლიდან 3-მა დაადასტურა</b> სასმელი წყლის მუდმივი მოხმარება, თუმცა ისინი კომპანიის მიერ აბონენტებად არ იყვნენ აღრიცხული</li>
 </ul>
@@ -2314,7 +2072,7 @@
 </div>
 <div class="n1-case">
 <div class="n1-case-head"><h4>დარიცხვის ანალიზი</h4></div>
-<ul "="" class="d5-red-bullets">
+<ul class="d5-list">
 <li><b>სამუშაო ჯგუფმა დამატებით შეისწავლა მომხმარებლები</b>, რომელთაც კომპანიის მხრიდან საერთოდ არ ერიცხებოდათ ან ერიცხებოდათ 1 ლარზე ნაკლები მომსახურების საფასური</li>
 <li><b>იდენტიფიცირდა 60 996 მომხმარებელი</b>, რომელთა დარიცხვა ნულოვანი ან 1 ლარზე ნაკლები იყო</li>
 <li><b>ამ მომხმარებლებიდან 33 868 აბონენტი</b> ყოველთვიურად მოიხმარდა 20 კვტ.სთ-ზე მეტ ელექტროენერგიას, რაც მიუთითებდა ობიექტის ფაქტობრივ გამოყენებაზე</li>
@@ -2339,44 +2097,24 @@
 <div class="topic-header"><div class="topic-number">3</div><div><h3>კომპენსაციები და პროცედურული ხარვეზები</h3></div></div>
 <div class="topic-body">
 <div class="green-note">კომისიამ დამატებით შეისწავლა კომპენსაციების დარიცხვის პრაქტიკა, ახალი მიერთებების ადმინისტრირება, ბილინგისა და GIS მონაცემების შესაბამისობა, აგრეთვე წყალმომარაგების შეწყვეტასთან დაკავშირებული პროცედურები, რის შედეგადაც გამოვლინდა რიგი სისტემური ხარვეზები</div>
-<div class="n1-case-grid findings-clean-grid">
-<div class="n1-case wide finding-clean-card">
+<div class="n1-case-grid">
+<div class="n1-case wide">
 <div class="n1-case-head"><h4>კომპენსაციების ადმინისტრირება</h4></div>
-<div class="finding-clean-text">
-<ul class="finding-clean-list">
-<li><strong>ახალი მიერთებისა და სიმძლავრის გაზრდის განაცხადების</strong> შესწავლისას გამოვლინდა, რომ მომსახურება რიგ შემთხვევებში <strong>დადგენილ ვადაში არ დასრულდა</strong>, თუმცა მომხმარებლებისთვის <strong>კომპენსაცია დადგენილი წესით არ გადახდილა</strong></li>
-<li><strong>ელექტრონულ ჟურნალსა</strong> და <strong>ბილინგის ბაზაში</strong> ასახული აბონენტის ნომრები რიგ შემთხვევებში ერთმანეთს არ ემთხვეოდა</li>
-</ul>
-</div>
+<p>ახალი მიერთებისა და სიმძლავრის გაზრდის განაცხადების შესწავლისას გამოვლინდა შემთხვევები, როდესაც მომსახურება დადგენილ ვადაში არ დასრულდა, თუმცა კომპენსაციების გადახდა არ მომხდარა დადგენილი წესით. გარდა ამისა, ბილინგის ბაზაში მომხმარებელზე მინიჭებული აბონენტის ნომერი რიგ შემთვევებში არ ემთვეოდა ჟურნალში მოწოდებულს</p>
 <div class="tariff-result-row refund-short-row">
-<div class="tariff-result-card"><strong>649</strong><span>ვადაგადაცილებული<br/>მიერთების შემთხვევა</span></div>
-<div class="tariff-result-card red"><strong>1 074 350 ₾</strong><span>დასარიცხი კომპენსაციის<br/>ოდენობა</span></div>
+<div class="tariff-result-card"><strong>649</strong><span>ვადაგადაცილებული მიერთების შემთხვევა</span></div>
+<div class="tariff-result-card red"><strong>1 074 350 ₾</strong><span>დასარიცხი კომპენსაციის ოდენობა</span></div>
 </div>
 </div>
-<div class="n1-case finding-clean-card">
+<div class="n1-case">
 <div class="n1-case-head"><h4>GIS მონაცემები და მომსახურების არეალები</h4></div>
-<div class="finding-clean-text">
-<p>შემოწმებით დადგინდა, რომ <strong>GIS მონაცემები არ იყო სრულყოფილი</strong> და სისტემა არ გამოიყენებოდა სრული ფუნქციური დანიშნულებით</p>
-<ul class="finding-clean-list">
-<li>მონაცემები <strong>დროულად არ ახლდებოდა</strong></li>
-<li>დასრულებული მიერთებები <strong>რუკაზე არ აისახებოდა</strong></li>
-<li>GIS არ გამოიყენებოდა <strong>წყლის მიწოდების წყვეტის არეალის განსაზღვრისთვის</strong></li>
-<li>სისტემის <strong>მიზნობრივი გამოყენება</strong> სათანადოდ არ ხორციელდებოდა</li>
-</ul>
+<p>დაფიქსირდა, რომ GIS რუკები არ იყო სრულყოფილი, არ ხდებოდა მონაცემების განახლება, მიერთების დასრულებისას შესაბამისი მონაცემების რუკაზე დატანა, არ გამოიყენებოდა წყლის მიწოდების წყვეტისას არეალის განსასაზღვრად და ზოგადად არ ხორციელდებოდა მათი მიზნობრივი გამოყენება</p>
 </div>
-</div>
-<div class="n1-case wide finding-clean-card">
+<div class="n1-case wide">
 <div class="n1-case-head"><h4>ერთიანი ადმინისტრირების მექანიზმის არასწორი გამოყენება</h4></div>
-<div class="finding-clean-text">
-<p>
-<strong>2021 წლის 5 ივლისის საკონსტიტუციო სასამართლოს გადაწყვეტილება 1/2/1248</strong>-ის შესაბამისად შეიტანა ცვლილებები მიწოდება-მოხმარების წესებსა და ერთიანი ადმინისტრირების შესახებ გადაწყვეტილებაში შედეგად, <strong>წყალმომარაგების დავალიანების</strong> გადაუხდელობის გამო ერთიანი ადმინისტრირების მექანიზმის გამოყენება დასაშვებია მხოლოდ მაშინ, თუ <strong>შეუძლებელია უშუალოდ სასმელი წყლის მიწოდების შეწყვეტა</strong></p>
-<ul class="finding-clean-list">
-<li><strong>2021 წლის დეკემბრიდან</strong> გარე და შიდა მრიცხველიანი აბონენტების გამიჯვნის მიუხედავად, კომპანია კვლავ აწვდიდა თელასს <strong>არასწორად იდენტიფიცირებულ აბონენტთა სიებს</strong>.</li>
-</ul>
-</div>
-<div class="tariff-result-row refund-short-row">
-<div class="tariff-result-card cut-card"><strong>896</strong><span>შეცდომით ჩაჭრილი აბონენტი</span></div>
-</div>
+<p>2021 წლის 5 ივლისის საკონსტიტუციო სასამართლოს გადაწყვეტილება 1/2/1248-ის შესაბამისად შეიტანა ცვლილებები მიწოდება-მოხმარების წესებსა და ერთიანი ადმინისტრირების შესახებ გადაწყვეტილებაში შედეგად, 
+        წყალმომარაგების დავალიანების გადაუხდელობის გამო ერთიანი ადმინისტრირების მექანიზმის გამოყენება დასაშვებია მხოლოდ მაშინ, თუ შეუძლებელია უშუალოდ სასმელი წყლის მიწოდების შეწყვეტა</p>
+ კომპანიამ 2021-ის დეკემბრიდან გარე და შიდა მრიცხველიანი აბონენტების გამიჯვნის მიუხედავად კომპანია კვლავ აწვდიდა თელასს ჩასაჭრელად არასწორი აბოენეტბის სიას. 896 არასწორად ჩაჭრილი აბონენტი
 </div>
 </div>
 <div class="n1-split-result">
@@ -2400,76 +2138,11 @@
 <li>კომპანიას დაევალა დარღვევების აღმოფხვრა, აბონენტების სრული იდენტიფიცირება, თანხების კორექტირება/დაბრუნება და შესრულების მიმდინარეობის შესახებ კომისიისთვის ინფორმაციის წარმოდგენა</li>
 </ul>
 </div>
-<div class="fine-box"><div class="fine-amount">75 000 ₾</div><div class="fine-label">დაკისრებული ჯარიმა</div><div class="extra-measures"><div>30.06.2024 - აბონენტების იდენტიფიცირება და ვალდებულებების შესრულება</div><div>2010 წლის 1 იანვრიდან - არასწორად დარიცხული თანხების კორექტირება</div><div>ყოველთვიურად - შესრულების შესახებ ინფორმაციის წარმოდგენა კომისიაში</div></div></div>
-</div>
-<div class="decision-schedule-wrap">
-<h4 class="decision-schedule-title">გეგმა-გრაფიკით განსაზღვრული ვალდებულებები</h4>
-<div class="decision-schedule-scroll">
-<table class="decision-schedule-table">
-<thead>
-<tr>
-<th>N</th>
-<th>გეგმა-გრაფიკით განსაზღვრული განსახორციელებელი ღონისძიების შინაარსი</th>
-<th>ვადა</th>
-
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="schedule-no">1</td>
-<td>საყოფაცხოვრებო სექტორის გამრიცხველიანებულ მომხმარებლებთან გასაგზავნი ქვითრების გასწორება და აღნიშნულზე კომისიის ინფორმირება</td>
-<td class="schedule-date">15.02.2024</td>
-
-</tr>
-<tr>
-<td class="schedule-no">2</td>
-<td>649 მიერთების განაცხადზე დარიცხული კომპენსაციის შესაბამისი აბონენტების წყლის ბილინგის სისტემაში გადატანა და აღნიშნულზე კომისიის ინფორმირება</td>
-<td class="schedule-date">29.02.2024</td>
-
-</tr>
-<tr>
-<td class="schedule-no">3</td>
-<td>სრულყოფილი GIS რუკის შექმნის სამოქმედო გეგმის კომისიაში წარმოდგენა</td>
-<td class="schedule-date">31.08.2024</td>
-
-</tr>
-<tr>
-<td class="schedule-no">4</td>
-<td>ბილინგის სისტემაში წამკითხველების ბაზების განახლება და ამ კუთხით არსებული ყველა ხარვეზის აღმოფხვრა</td>
-<td class="schedule-date">12.02.2024</td>
-
-</tr>
-<tr>
-<td class="schedule-no">5</td>
-<td>კომისიაში ბილინგის ბაზის ინვენტარიზაციის სამოქმედო გეგმის წარმოდგენა, მომხმარებლის სტატუსის არასწორად განსაზღვრის შემთხვევების გამოსწორების ღონისძიებებისა და ვადების მითითებით</td>
-<td class="schedule-date">29.02.2024</td>
-
-</tr>
-<tr>
-<td class="schedule-no">6</td>
-<td>ამ გადაწყვეტილების დანართი N2-ით განსაზღვრულ აბონენტებს დაუკომპენსირდეს ჩაჭრის საფასური, რომელიც უნდა აესახოთ სააბონენტო ბარათზე</td>
-<td class="schedule-date">31.03.2024</td>
-
-</tr>
-<tr>
-<td class="schedule-no">7</td>
-<td>კომისიის თანამშრომლების დაშვების უზრუნველყოფა კომპანიის ბაზებთან</td>
-<td class="schedule-date">08.02.2024 - 31.12.2024</td>
-
-</tr>
-<tr>
-<td class="schedule-no">8</td>
-<td>საკუთარ სალიცენზიო არეალში არსებულ იმ მომხმარებლების სრულყოფილად აღრიცხვა და აბონენტის სტატუსის მინიჭება, რომლებიც კომპანიისგან იღებენ წყალარინების ან/და სასმელი წყლის მიწოდების მომსახურებას და ამ გადაწყვეტილების მიღების მომენტისათვის არ არიან აბონენტებად აღრიცხულნი</td>
-<td class="schedule-date">01.03.2025</td>
-
-</tr>
-</tbody>
-</table>
+<div class="fine-box"><div class="fine-amount">75 000 ₾</div><div class="fine-label">დაკისრებული ჯარიმა</div><div class="extra-measures"><div>30.06.2024 - აბონენტების იდენტიფიცირება და ვალდებულებების შესრულება</div><div>2010 წლის 1 იანვრიდან - არასწორად დარიცხული თანხების კორექტირება</div><div>ყოველთვიურად - შესრულების შესახებ ინფორმაციის წარმოდგენა კომისიაში</div><div>გეგმა-გრაფიკით განსაზღვრული ვალდებულებების შესრულება</div></div></div>
 </div>
 </div>
 </div>
-</div>
-</div></section>
+</section>
 </main>
 </div>
 <script>
